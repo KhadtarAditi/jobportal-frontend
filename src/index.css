@@ -1,4 +1,5 @@
-@import "tailwindcss";
+﻿@import "tailwindcss";
+@import "./styles/final-theme.css";
 
 /* =========================================
    JOBPORTAL - SOFT AURORA DESIGN SYSTEM
@@ -62,7 +63,7 @@
   --color-slate-900: #382c3b;
   --color-slate-950: #291f2c;
 
-  --font-sans: "Segoe UI", Arial, sans-serif;
+  --font-sans: Georgia, "Times New Roman", serif;
 }
 
 /* =========================================
@@ -71,10 +72,7 @@
 
 :root {
 
-  font-family:
-    "Segoe UI",
-    Arial,
-    sans-serif;
+  font-family: Georgia, "Times New Roman", serif;
 
   color: #382c3b;
 
@@ -689,4 +687,116 @@ textarea::placeholder {
 
   }
 
+}
+/* =========================================
+   ORIGINAL PASTEL PALETTE RESTORATION
+   ========================================= */
+
+@theme {
+  --font-sans: Georgia, "Times New Roman", serif;
+  --font-serif: Georgia, "Times New Roman", serif;
+
+  /* Replace green with pink and purple */
+
+  --color-green-50: #fff8fa;
+  --color-green-100: #f4dce5;
+  --color-green-200: #e8dff5;
+  --color-green-300: #d5b5d8;
+  --color-green-400: #b58bb9;
+  --color-green-500: #9c749f;
+  --color-green-600: #795478;
+  --color-green-700: #674566;
+  --color-green-800: #523650;
+  --color-green-900: #382c3b;
+  --color-green-950: #291f2c;
+
+  /* Replace emerald */
+
+  --color-emerald-50: #fff8fa;
+  --color-emerald-100: #f4dce5;
+  --color-emerald-200: #e8dff5;
+  --color-emerald-300: #d5b5d8;
+  --color-emerald-400: #b58bb9;
+  --color-emerald-500: #9c749f;
+  --color-emerald-600: #795478;
+  --color-emerald-700: #674566;
+  --color-emerald-800: #523650;
+  --color-emerald-900: #382c3b;
+  --color-emerald-950: #291f2c;
+
+  /* Replace teal */
+
+  --color-teal-50: #fff8fa;
+  --color-teal-100: #f4dce5;
+  --color-teal-200: #e8dff5;
+  --color-teal-300: #d5b5d8;
+  --color-teal-400: #b58bb9;
+  --color-teal-500: #9c749f;
+  --color-teal-600: #795478;
+  --color-teal-700: #674566;
+  --color-teal-800: #523650;
+  --color-teal-900: #382c3b;
+  --color-teal-950: #291f2c;
+}
+
+/* =========================================
+   GLOBAL EDITORIAL TYPOGRAPHY
+   ========================================= */
+
+html,
+body,
+#root {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+#root * {
+  font-family: Georgia, "Times New Roman", serif !important;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  letter-spacing: -0.025em;
+}
+
+.editorial-heading {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 500;
+  letter-spacing: -0.035em;
+}
+
+/* Company identity tiles */
+
+.company-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: #f4dce5;
+  color: #795478;
+  border: 1px solid #eadce8;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.company-logo img {
+  width: 65%;
+  height: 65%;
+  object-fit: contain;
+}
+
+.company-logo-initials {
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -0.04em;
 }

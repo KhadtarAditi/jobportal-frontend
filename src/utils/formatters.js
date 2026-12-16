@@ -1,3 +1,10 @@
+export function cleanDisplayName(value = "") {
+  return String(value ?? "")
+    .replace(/\[demo\]|\(demo\)/gi, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
 export function formatCurrency(amount) {
   return new Intl.NumberFormat("en-IN", {
     style: "currency",
@@ -7,6 +14,10 @@ export function formatCurrency(amount) {
 }
 
 export function formatSalary(amount) {
+  if (amount == null || amount === "") {
+    return "Not disclosed";
+  }
+
   const salary = Number(amount);
 
   if (!Number.isFinite(salary)) {
@@ -14,7 +25,7 @@ export function formatSalary(amount) {
   }
 
   if (salary >= 100000) {
-    return `₹${(salary / 100000).toFixed(2)} LPA`;
+    return `\u20B9${(salary / 100000).toFixed(2)} LPA`;
   }
 
   return `${formatCurrency(salary)} / year`;
@@ -23,7 +34,7 @@ export function formatSalary(amount) {
 export function formatDate(value) {
   if (!value) return "Not available";
 
-  const date = new Date(value.replace(" ", "T"));
+  const date = new Date(String(value).replace(" ", "T"));
 
   if (Number.isNaN(date.getTime())) {
     return "Invalid date";
@@ -37,11 +48,12 @@ export function formatDate(value) {
 }
 
 export function getInitials(name = "") {
-  return name
-    .trim()
-    .split(/\s+/)
-    .filter(Boolean)
-    .slice(0, 2)
-    .map((word) => word[0].toUpperCase())
-    .join("");
+  return (
+    cleanDisplayName(name)
+      .split(/\s+/)
+      .filter(Boolean)
+      .slice(0, 2)
+      .map((word) => word[0].toUpperCase())
+      .join("") || "C"
+  );
 }

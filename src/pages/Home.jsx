@@ -1,4 +1,4 @@
-import { useState } from "react";
+﻿import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 
 import {
@@ -24,6 +24,12 @@ import {
 import useJobs from "../hooks/useJobs";
 import useAuth from "../hooks/useAuth";
 
+import CompanyLogo from "../components/CompanyLogo";
+
+import {
+  cleanDisplayName,
+} from "../utils/formatters";
+
 import "../styles/theme.css";
 
 const categoryIcons = {
@@ -40,10 +46,10 @@ const sectionClass =
   "max-w-7xl mx-auto px-5 sm:px-8 lg:px-12";
 
 const buttonClass =
-  "inline-flex items-center justify-center gap-2 rounded-full bg-[#795478] px-6 py-3.5 text-sm font-semibold text-white hover:bg-[#654365] transition";
+  "inline-flex items-center justify-center gap-2 rounded-full bg-[#795478] px-6 py-3.5 text-sm font-medium text-white hover:bg-[#674566] transition";
 
 const linkClass =
-  "inline-flex items-center gap-2 text-sm font-semibold text-[#795478] hover:text-[#382C3B] transition";
+  "inline-flex items-center gap-2 text-sm font-medium text-[#795478] hover:text-[#382C3B] transition";
 
 export default function Home() {
   const [keyword, setKeyword] = useState("");
@@ -92,17 +98,19 @@ export default function Home() {
     },
   ];
 
-  function getCompanyName(job) {
-    const company = companies.find(
+  function getCompany(job) {
+    return companies.find(
       (item) =>
         Number(item.company_id) ===
         Number(job.company_id)
     );
+  }
 
-    return (
-      job.company_name ||
-      company?.company_name ||
-      "Company"
+  function getCompanyName(job) {
+    return cleanDisplayName(
+      getCompany(job)?.company_name ||
+        job.company_name ||
+        "Company"
     );
   }
 
@@ -125,11 +133,15 @@ export default function Home() {
   }
 
   return (
-    <div className="bg-[#FFF8FA] text-[#382C3B]">
+    <div className="bg-[#FFF8FA] text-[#382C3B] font-serif">
+
+      
 
       {/* HERO SECTION */}
 
-      <section className={`${sectionClass} pt-14 pb-16 md:pt-20 md:pb-24`}>
+      <section
+        className={`${sectionClass} pt-14 pb-16 md:pt-20 md:pb-24`}
+      >
 
         <div className="grid lg:grid-cols-[1.15fr_0.85fr] gap-12 lg:gap-16 items-center">
 
@@ -206,7 +218,7 @@ export default function Home() {
 
               <button
                 type="submit"
-                className="mt-3 flex w-full items-center justify-center gap-2 rounded-xl bg-[#795478] py-3.5 text-sm font-semibold text-white hover:bg-[#654365]"
+                className="mt-3 flex w-full items-center justify-center gap-2 rounded-xl bg-[#795478] py-3.5 text-sm font-medium text-white hover:bg-[#674566]"
               >
                 Explore jobs
                 <ArrowRight size={18} />
@@ -214,7 +226,7 @@ export default function Home() {
 
             </form>
 
-            {/* QUICK SEARCH */}
+            {/* POPULAR SEARCHES */}
 
             <div className="flex flex-wrap items-center gap-2 mt-5 text-sm">
 
@@ -243,9 +255,9 @@ export default function Home() {
 
           </div>
 
-          {/* LIVE JOB PREVIEW */}
+          {/* FEATURED JOBS */}
 
-          <aside className="rounded-[32px] bg-[#E8DFF5] p-5 sm:p-8">
+          <aside className="rounded-[32px] bg-[#E8DFF5]/80 border border-white/70 p-5 sm:p-8">
 
             <div className="flex items-center justify-between gap-3 mb-6">
 
@@ -256,7 +268,7 @@ export default function Home() {
                 </h2>
 
                 <p className="text-sm mt-1 text-[#6B5D70]">
-                  Explore available opportunities
+                  Explore career opportunities
                 </p>
 
               </div>
@@ -277,7 +289,7 @@ export default function Home() {
 
                   <Link
                     to="/jobs"
-                    className="block mt-3 font-semibold text-[#795478]"
+                    className="block mt-3 font-medium text-[#795478]"
                   >
                     Browse jobs
                   </Link>
@@ -291,33 +303,30 @@ export default function Home() {
                   <Link
                     key={job.job_id}
                     to={`/jobs/${job.job_id}`}
-                    className="group flex items-start gap-4 rounded-2xl border border-white bg-white p-4 hover:border-[#D5B5D8] transition"
+                    className="group flex items-start gap-4 rounded-2xl border border-white bg-white/90 p-4 hover:border-[#D5B5D8] transition"
                   >
 
-                    <div className="rounded-xl bg-[#F4DCE5] p-3 text-[#795478] shrink-0">
-
-                      <Building2 size={22} />
-
-                    </div>
+                    <CompanyLogo
+                      company={getCompany(job)}
+                      name={getCompanyName(job)}
+                      size={50}
+                    />
 
                     <div className="flex-1 min-w-0">
 
-                      <h3 className="font-semibold text-sm group-hover:text-[#795478]">
-                        {job.job_title}
+                      <h3 className="font-serif font-medium text-base group-hover:text-[#795478]">
+                        {cleanDisplayName(job.job_title)}
                       </h3>
 
-                      <p className="text-xs mt-1 text-[#6B5D70]">
+                      <p className="text-sm mt-1 text-[#6B5D70]">
                         {getCompanyName(job)}
                       </p>
 
                       <div className="flex flex-wrap gap-x-3 gap-y-1 mt-3 text-xs text-[#795478]">
 
                         <span className="flex items-center gap-1">
-
                           <MapPin size={13} />
-
                           {job.location}
-
                         </span>
 
                         <span>
@@ -343,7 +352,7 @@ export default function Home() {
 
             <Link
               to="/jobs"
-              className="mt-6 flex items-center justify-center gap-2 text-sm font-semibold text-[#795478]"
+              className="mt-6 flex items-center justify-center gap-2 text-sm font-medium text-[#795478]"
             >
               View all opportunities
               <ArrowRight size={17} />
@@ -355,11 +364,13 @@ export default function Home() {
 
       </section>
 
-      {/* ACTUAL DATABASE STATISTICS */}
+      {/* DATABASE STATISTICS */}
 
-      <section className="border-y border-[#EADCE8] bg-white">
+      <section className="border-y border-[#EADCE8] bg-white/80">
 
-        <div className={`${sectionClass} grid grid-cols-1 sm:grid-cols-3 py-8 gap-8`}>
+        <div
+          className={`${sectionClass} grid grid-cols-1 sm:grid-cols-3 py-8 gap-8`}
+        >
 
           {stats.map(({ value, label, Icon }) => (
 
@@ -369,9 +380,7 @@ export default function Home() {
             >
 
               <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#F4DCE5] text-[#795478]">
-
                 <Icon size={22} />
-
               </div>
 
               <div>
@@ -380,7 +389,7 @@ export default function Home() {
                   {value}
                 </p>
 
-                <p className="text-xs text-[#6B5D70]">
+                <p className="text-sm text-[#6B5D70]">
                   {label}
                 </p>
 
@@ -406,18 +415,14 @@ export default function Home() {
               Find your direction.
             </h2>
 
-            <p className="mt-3 text-sm text-[#6B5D70]">
+            <p className="mt-3 text-base text-[#6B5D70]">
               Explore opportunities by career category.
             </p>
 
           </div>
 
-          <Link
-            to="/categories"
-            className={linkClass}
-          >
+          <Link to="/categories" className={linkClass}>
             All categories
-
             <ArrowRight size={17} />
           </Link>
 
@@ -456,23 +461,18 @@ export default function Home() {
                         : "bg-[#E8DFF5]"
                     }`}
                   >
-
                     <Icon size={23} />
-
                   </div>
 
                   <div className="flex-1 min-w-0">
 
-                    <h3 className="font-semibold text-sm">
+                    <h3 className="font-serif font-medium text-base">
                       {category.category_name}
                     </h3>
 
-                    <p className="text-xs mt-2 text-[#6B5D70]">
-
+                    <p className="text-sm mt-2 text-[#6B5D70]">
                       {jobCount}{" "}
-
                       {jobCount === 1 ? "job" : "jobs"}
-
                     </p>
 
                   </div>
@@ -487,6 +487,7 @@ export default function Home() {
               </Link>
 
             );
+
           })}
 
         </div>
@@ -501,7 +502,7 @@ export default function Home() {
 
       {/* COMPANIES */}
 
-      <section className="bg-[#F8EFF5] py-16 md:py-20">
+      <section className="bg-[#F8EFF5]/80 py-16 md:py-20">
 
         <div className={sectionClass}>
 
@@ -513,16 +514,13 @@ export default function Home() {
                 Meet the companies.
               </h2>
 
-              <p className="text-sm text-[#6B5D70] mt-3">
-                Discover employers and their open positions.
+              <p className="text-base text-[#6B5D70] mt-3">
+                Discover employers and explore career paths.
               </p>
 
             </div>
 
-            <Link
-              to="/companies"
-              className={linkClass}
-            >
+            <Link to="/companies" className={linkClass}>
               All companies
               <ArrowRight size={17} />
             </Link>
@@ -549,11 +547,10 @@ export default function Home() {
 
                   <div className="flex items-start justify-between">
 
-                    <div className="rounded-xl bg-[#E8DFF5] p-3 text-[#795478]">
-
-                      <Building2 size={24} />
-
-                    </div>
+                    <CompanyLogo
+                      company={company}
+                      size={64}
+                    />
 
                     <ArrowUpRight
                       size={18}
@@ -562,29 +559,23 @@ export default function Home() {
 
                   </div>
 
-                  <h3 className="font-semibold mt-5">
-
-                    {company.company_name}
-
+                  <h3 className="font-serif text-xl font-medium mt-5">
+                    {cleanDisplayName(company.company_name)}
                   </h3>
 
-                  <p className="mt-2 text-xs text-[#6B5D70]">
-
+                  <p className="mt-2 text-sm text-[#6B5D70]">
                     {company.industry || "Organization"}
-
                   </p>
 
-                  <p className="mt-4 text-xs font-medium text-[#795478]">
-
-                    {jobCount} open{" "}
-
+                  <p className="mt-4 text-sm font-medium text-[#795478]">
+                    {jobCount} listed{" "}
                     {jobCount === 1 ? "position" : "positions"}
-
                   </p>
 
                 </Link>
 
               );
+
             })}
 
           </div>
@@ -655,27 +646,20 @@ export default function Home() {
               },
             ].map(({ Icon, title, description }) => (
 
-              <div
-                key={title}
-                className="flex gap-4 py-6"
-              >
+              <div key={title} className="flex gap-4 py-6">
 
                 <div className="rounded-xl bg-[#F4DCE5] p-3 text-[#795478] h-fit">
-
                   <Icon size={23} />
-
                 </div>
 
                 <div>
 
-                  <h3 className="font-semibold">
+                  <h3 className="font-serif text-lg font-medium">
                     {title}
                   </h3>
 
                   <p className="text-sm text-[#6B5D70] mt-2 leading-relaxed">
-
                     {description}
-
                   </p>
 
                 </div>
@@ -699,34 +683,30 @@ export default function Home() {
           <div>
 
             <h2 className="editorial-heading text-4xl">
-
               Your future starts here.
-
             </h2>
 
-            <p className="mt-3 text-sm text-[#F4DCE5]">
-
+            <p className="mt-3 text-base text-[#F4DCE5]">
               Find an opportunity worth pursuing.
-
             </p>
 
           </div>
 
           <Link
             to="/jobs"
-            className="inline-flex w-fit items-center gap-2 rounded-full bg-white px-6 py-3.5 font-semibold text-sm text-[#795478] hover:bg-[#F4DCE5]"
+            className="inline-flex w-fit items-center gap-2 rounded-full bg-white px-6 py-3.5 font-medium text-sm text-[#795478] hover:bg-[#F4DCE5]"
           >
-
             Browse opportunities
-
             <ArrowUpRight size={18} />
-
           </Link>
 
         </div>
 
       </section>
 
-    </div>
+          <footer className="px-5 py-4 text-center text-xs text-[#796A79]">
+        Academic project. Listings are illustrative and not actual vacancies.
+      </footer>
+</div>
   );
 }

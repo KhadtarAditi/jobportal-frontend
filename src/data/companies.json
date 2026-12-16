@@ -64,7 +64,7 @@
   },
   {
     "company_id": 8,
-    "company_name": "Accenture (Demo)",
+    "company_name": "Accenture",
     "website": null,
     "industry": "Professional services and technology consulting",
     "company_size": null,
@@ -73,7 +73,7 @@
   },
   {
     "company_id": 9,
-    "company_name": "Adobe (Demo)",
+    "company_name": "Adobe",
     "website": null,
     "industry": "Creative and digital software",
     "company_size": null,
@@ -82,7 +82,7 @@
   },
   {
     "company_id": 10,
-    "company_name": "Amazon (Demo)",
+    "company_name": "Amazon",
     "website": null,
     "industry": "E-commerce and technology",
     "company_size": null,
@@ -91,7 +91,7 @@
   },
   {
     "company_id": 11,
-    "company_name": "Apple (Demo)",
+    "company_name": "Apple",
     "website": null,
     "industry": "Consumer technology",
     "company_size": null,
@@ -100,7 +100,7 @@
   },
   {
     "company_id": 12,
-    "company_name": "Atlassian (Demo)",
+    "company_name": "Atlassian",
     "website": null,
     "industry": "Collaboration software",
     "company_size": null,
@@ -109,7 +109,7 @@
   },
   {
     "company_id": 13,
-    "company_name": "Flipkart (Demo)",
+    "company_name": "Flipkart",
     "website": null,
     "industry": "E-commerce technology",
     "company_size": null,
@@ -118,7 +118,7 @@
   },
   {
     "company_id": 14,
-    "company_name": "Google (Demo)",
+    "company_name": "Google",
     "website": null,
     "industry": "Technology and software",
     "company_size": null,
@@ -127,7 +127,7 @@
   },
   {
     "company_id": 15,
-    "company_name": "IBM (Demo)",
+    "company_name": "IBM",
     "website": null,
     "industry": "Enterprise technology and consulting",
     "company_size": null,
@@ -136,7 +136,7 @@
   },
   {
     "company_id": 16,
-    "company_name": "Infosys (Demo)",
+    "company_name": "Infosys",
     "website": null,
     "industry": "IT services and consulting",
     "company_size": null,
@@ -145,7 +145,7 @@
   },
   {
     "company_id": 17,
-    "company_name": "JPMorgan Chase (Demo)",
+    "company_name": "JPMorgan Chase",
     "website": null,
     "industry": "Financial services",
     "company_size": null,
@@ -154,7 +154,7 @@
   },
   {
     "company_id": 18,
-    "company_name": "Microsoft (Demo)",
+    "company_name": "Microsoft",
     "website": null,
     "industry": "Enterprise software and cloud",
     "company_size": null,
@@ -163,7 +163,7 @@
   },
   {
     "company_id": 19,
-    "company_name": "NVIDIA (Demo)",
+    "company_name": "NVIDIA",
     "website": null,
     "industry": "Computing and semiconductors",
     "company_size": null,
@@ -172,7 +172,7 @@
   },
   {
     "company_id": 20,
-    "company_name": "Oracle (Demo)",
+    "company_name": "Oracle",
     "website": null,
     "industry": "Enterprise software and databases",
     "company_size": null,
@@ -181,7 +181,7 @@
   },
   {
     "company_id": 21,
-    "company_name": "PhonePe (Demo)",
+    "company_name": "PhonePe",
     "website": null,
     "industry": "Financial technology",
     "company_size": null,
@@ -190,7 +190,7 @@
   },
   {
     "company_id": 22,
-    "company_name": "Razorpay (Demo)",
+    "company_name": "Razorpay",
     "website": null,
     "industry": "Financial technology",
     "company_size": null,
@@ -199,7 +199,7 @@
   },
   {
     "company_id": 23,
-    "company_name": "Reliance Jio (Demo)",
+    "company_name": "Reliance Jio",
     "website": null,
     "industry": "Telecommunications and digital technology",
     "company_size": null,
@@ -208,7 +208,7 @@
   },
   {
     "company_id": 24,
-    "company_name": "Salesforce (Demo)",
+    "company_name": "Salesforce",
     "website": null,
     "industry": "Cloud business software",
     "company_size": null,
@@ -217,7 +217,7 @@
   },
   {
     "company_id": 25,
-    "company_name": "SAP (Demo)",
+    "company_name": "SAP",
     "website": null,
     "industry": "Enterprise application software",
     "company_size": null,
@@ -226,7 +226,7 @@
   },
   {
     "company_id": 26,
-    "company_name": "Tata Consultancy Services (Demo)",
+    "company_name": "Tata Consultancy Services",
     "website": null,
     "industry": "IT services and consulting",
     "company_size": null,
@@ -235,7 +235,7 @@
   },
   {
     "company_id": 27,
-    "company_name": "Uber (Demo)",
+    "company_name": "Uber",
     "website": null,
     "industry": "Mobility technology",
     "company_size": null,

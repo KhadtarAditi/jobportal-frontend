@@ -1,0 +1,257 @@
+/* =========================================
+   JOBPORTAL - FINAL EDITORIAL PASTEL THEME
+   ========================================= */
+
+@theme {
+  --font-sans: Georgia, "Times New Roman", serif;
+  --font-serif: Georgia, "Times New Roman", serif;
+
+  /* ORIGINAL BRAND PALETTE */
+
+  --color-brand-50: #fff8fa;
+  --color-brand-100: #f4dce5;
+  --color-brand-200: #e8dff5;
+  --color-brand-300: #d5b5d8;
+  --color-brand-400: #b58bb9;
+  --color-brand-500: #9c749f;
+  --color-brand-600: #795478;
+  --color-brand-700: #674566;
+  --color-brand-800: #523650;
+  --color-brand-900: #382c3b;
+  --color-brand-950: #291f2c;
+
+  /* GREEN REPLACEMENT */
+
+  --color-green-50: #fff8fa;
+  --color-green-100: #f4dce5;
+  --color-green-200: #e8dff5;
+  --color-green-300: #d5b5d8;
+  --color-green-400: #b58bb9;
+  --color-green-500: #9c749f;
+  --color-green-600: #795478;
+  --color-green-700: #674566;
+  --color-green-800: #523650;
+  --color-green-900: #382c3b;
+  --color-green-950: #291f2c;
+
+  /* EMERALD REPLACEMENT */
+
+  --color-emerald-50: #fff8fa;
+  --color-emerald-100: #f4dce5;
+  --color-emerald-200: #e8dff5;
+  --color-emerald-300: #d5b5d8;
+  --color-emerald-400: #b58bb9;
+  --color-emerald-500: #9c749f;
+  --color-emerald-600: #795478;
+  --color-emerald-700: #674566;
+  --color-emerald-800: #523650;
+  --color-emerald-900: #382c3b;
+  --color-emerald-950: #291f2c;
+
+  /* TEAL REPLACEMENT */
+
+  --color-teal-50: #fff8fa;
+  --color-teal-100: #f4dce5;
+  --color-teal-200: #e8dff5;
+  --color-teal-300: #d5b5d8;
+  --color-teal-400: #b58bb9;
+  --color-teal-500: #9c749f;
+  --color-teal-600: #795478;
+  --color-teal-700: #674566;
+  --color-teal-800: #523650;
+  --color-teal-900: #382c3b;
+  --color-teal-950: #291f2c;
+
+  /* LIME REPLACEMENT */
+
+  --color-lime-50: #fff8fa;
+  --color-lime-100: #f4dce5;
+  --color-lime-200: #e8dff5;
+  --color-lime-300: #d5b5d8;
+  --color-lime-400: #b58bb9;
+  --color-lime-500: #9c749f;
+  --color-lime-600: #795478;
+  --color-lime-700: #674566;
+  --color-lime-800: #523650;
+  --color-lime-900: #382c3b;
+  --color-lime-950: #291f2c;
+}
+
+/* GLOBAL TYPOGRAPHY */
+
+html,
+body,
+#root {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+#root * {
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif !important;
+}
+
+button,
+input,
+select,
+textarea,
+option {
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  letter-spacing: -0.025em;
+}
+
+.editorial-heading {
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-weight: 500;
+  letter-spacing: -0.035em;
+}
+
+/* ORIGINAL COLOUR VARIABLES */
+
+:root {
+  --jp-blush: #fff8fa;
+  --jp-pink: #f4dce5;
+  --jp-lavender: #e8dff5;
+  --jp-mauve: #d5b5d8;
+  --jp-plum: #795478;
+  --jp-dark: #382c3b;
+
+  --primary-color: #795478;
+  --primary-hover: #674566;
+  --secondary-color: #e8dff5;
+  --accent-color: #f4dce5;
+  --background-color: #fff8fa;
+  --border-color: #d5b5d8;
+  --text-color: #382c3b;
+  --muted-text: #6b5d70;
+}
+
+/* FORM CONTROLS */
+
+input,
+select,
+textarea {
+  accent-color: #795478;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #75647b;
+}
+
+/* TEXT SELECTION */
+
+::selection {
+  background-color: #d5b5d8;
+  color: #382c3b;
+}
+
+/* ACCESSIBILITY */
+
+:where(
+  button,
+  a,
+  input,
+  select,
+  textarea
+):focus-visible {
+  outline-color: #795478;
+}
+
+/* REMOVE HARD-CODED SAGE ACCENTS */
+
+[class*="bg-[#E8EFE5]"] {
+  background-color: #f4dce5;
+}
+
+[class*="bg-[#F3F2ED]"] {
+  background-color: #fff8fa;
+}
+
+[class*="text-[#526B50]"],
+[class*="text-[#304B32]"] {
+  color: #795478;
+}
+
+[class*="text-[#303D32]"] {
+  color: #382c3b;
+}
+
+[class*="text-[#7B8279]"],
+[class*="text-[#6B7066]"],
+[class*="text-[#777E74]"],
+[class*="text-[#92988E]"] {
+  color: #6b5d70;
+}
+
+[class*="border-[#E5E8E0]"],
+[class*="border-[#E9ECE5]"] {
+  border-color: #eadce8;
+}
+
+[class*="hover:border-[#A8B9A3]"]:hover {
+  border-color: #d5b5d8;
+}
+
+/* COMPANY LOGOS */
+
+.company-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  overflow: hidden;
+  border-radius: 16px;
+  background: linear-gradient(
+    135deg,
+    #f4dce5,
+    #e8dff5
+  );
+  color: #795478;
+}
+
+.company-logo img {
+  object-fit: contain;
+}
+
+/* SMOOTH INTERACTIONS */
+
+a,
+button,
+input,
+select,
+textarea {
+  transition:
+    color 220ms ease,
+    background-color 220ms ease,
+    border-color 220ms ease,
+    box-shadow 250ms ease,
+    transform 250ms ease;
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
