@@ -1,0 +1,378 @@
+/* =========================================
+   JOBPORTAL - LUXURY PASTEL GLASS THEME
+   ========================================= */
+
+
+/* =========================================
+   REMOVE ALL PREVIOUS RIPPLE AND SPARKLES
+   ========================================= */
+
+.jp-ripple-layer,
+
+.jp-sparkles-visible-layer,
+
+.jp-cursor-sparkle-layer,
+
+.jp-sparkle-background {
+
+  display: none !important;
+
+}
+
+.pastel-button::after,
+
+section:has(h1.editorial-heading)
+  form
+  button::after {
+
+  content: none !important;
+
+  animation: none !important;
+
+}
+
+
+/* =========================================
+   GLASS NAVBAR & DASHBOARD HEADER
+   ========================================= */
+
+header:not(aside header) {
+
+  background-color:
+
+    rgba(255, 248, 250, 0.76);
+
+  backdrop-filter:
+
+    blur(18px) saturate(120%);
+
+  -webkit-backdrop-filter:
+
+    blur(18px) saturate(120%);
+
+  border-bottom:
+
+    1px solid rgba(213, 181, 216, 0.35);
+
+  box-shadow:
+
+    0 3px 20px rgba(121, 84, 120, 0.025);
+
+}
+
+
+/* =========================================
+   HOMEPAGE GLASS JOB PANEL
+   ========================================= */
+
+aside:has(.editorial-heading) {
+
+  background-color:
+
+    rgba(232, 223, 245, 0.55);
+
+  backdrop-filter:
+
+    blur(16px) saturate(115%);
+
+  -webkit-backdrop-filter:
+
+    blur(16px) saturate(115%);
+
+  border:
+
+    1px solid rgba(255, 255, 255, 0.85);
+
+  box-shadow:
+
+    0 14px 40px rgba(121, 84, 120, 0.08),
+
+    inset 0 1px 0 rgba(255, 255, 255, 0.8);
+
+}
+
+
+/* =========================================
+   TRANSLUCENT SEARCH BAR
+   ========================================= */
+
+section:has(h1.editorial-heading) form {
+
+  background-color:
+
+    rgba(255, 255, 255, 0.7);
+
+  backdrop-filter:
+
+    blur(14px);
+
+  -webkit-backdrop-filter:
+
+    blur(14px);
+
+  border-color:
+
+    rgba(213, 181, 216, 0.5);
+
+  box-shadow:
+
+    0 6px 22px rgba(121, 84, 120, 0.05),
+
+    inset 0 1px 0 rgba(255, 255, 255, 0.85);
+
+}
+
+section:has(h1.editorial-heading) form label {
+
+  background-color:
+
+    rgba(255, 248, 250, 0.72);
+
+}
+
+
+/* =========================================
+   GLASS JOB, COMPANY & CATEGORY CARDS
+   ========================================= */
+
+.home-link-card,
+
+.pastel-card,
+
+aside a.group.bg-white,
+
+a.rounded-2xl.bg-white[href],
+
+article.bg-white:not(:has(input, textarea, select, form)) {
+
+  background-color:
+
+    rgba(255, 255, 255, 0.76);
+
+  border-color:
+
+    rgba(213, 181, 216, 0.5);
+
+  box-shadow:
+
+    0 5px 24px rgba(121, 84, 120, 0.045),
+
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+
+}
+
+
+/* =========================================
+   TRANSLUCENT DASHBOARD SECTIONS
+   ========================================= */
+
+#root main section.bg-white,
+
+#root main div.bg-white.rounded-2xl,
+
+#root main div.bg-white.rounded-3xl {
+
+  background-color:
+
+    rgba(255, 255, 255, 0.82);
+
+  border-color:
+
+    rgba(213, 181, 216, 0.45);
+
+}
+
+
+/* =========================================
+   READABLE FORM CONTAINERS
+   ========================================= */
+
+#root main section.bg-white:has(form),
+
+#root main article.bg-white:has(form),
+
+#root main div.bg-white.rounded-2xl:has(form) {
+
+  background-color:
+
+    rgba(255, 255, 255, 0.94);
+
+}
+
+
+/* =========================================
+   SOFT GLASS SIDEBAR
+   ========================================= */
+
+aside.bg-slate-900 {
+
+  background-color:
+
+    rgba(56, 44, 59, 0.94);
+
+  backdrop-filter: blur(14px);
+
+  -webkit-backdrop-filter: blur(14px);
+
+}
+
+
+/* =========================================
+   GLASS MOBILE NAVIGATION
+   ========================================= */
+
+#mobile-navigation {
+
+  background-color:
+
+    rgba(255, 248, 250, 0.94);
+
+  backdrop-filter:
+
+    blur(18px);
+
+  -webkit-backdrop-filter:
+
+    blur(18px);
+
+}
+
+
+/* =========================================
+   SOFT CURSOR GLOW
+   ========================================= */
+
+.jp-cursor-glow {
+
+  background:
+
+    radial-gradient(
+
+      circle,
+
+      rgba(213, 181, 216, 0.14),
+
+      rgba(232, 223, 245, 0.06) 40%,
+
+      transparent 70%
+
+    );
+
+}
+
+
+/* =========================================
+   GLASS HOVER EFFECTS
+   ========================================= */
+
+@media (hover: hover) and (pointer: fine) {
+
+  .home-link-card:hover,
+
+  .pastel-card:hover,
+
+  aside a.group.bg-white:hover,
+
+  a.rounded-2xl.bg-white[href]:hover,
+
+  article.bg-white:not(:has(input, textarea, select, form)):hover {
+
+    background-color:
+
+      rgba(255, 255, 255, 0.96);
+
+    border-color:
+
+      rgba(181, 139, 185, 0.65);
+
+    box-shadow:
+
+      0 14px 32px rgba(121, 84, 120, 0.12),
+
+      inset 0 1px 0 rgba(255, 255, 255, 0.95);
+
+  }
+
+}
+
+
+/* =========================================
+   PREMIUM SEARCH FOCUS
+   ========================================= */
+
+section:has(h1.editorial-heading)
+  form:focus-within {
+
+  background-color:
+
+    rgba(255, 255, 255, 0.93);
+
+  box-shadow:
+
+    0 0 0 4px rgba(213, 181, 216, 0.2),
+
+    0 12px 30px rgba(121, 84, 120, 0.08);
+
+}
+
+
+/* =========================================
+   MOBILE GLASS OPTIMIZATION
+   ========================================= */
+
+@media (max-width: 768px) {
+
+  header:not(aside header) {
+
+    background-color:
+
+      rgba(255, 248, 250, 0.92);
+
+    backdrop-filter: blur(10px);
+
+    -webkit-backdrop-filter: blur(10px);
+
+  }
+
+  aside:has(.editorial-heading) {
+
+    backdrop-filter: blur(8px);
+
+    -webkit-backdrop-filter: blur(8px);
+
+  }
+
+  .home-link-card,
+
+  .pastel-card,
+
+  article.bg-white:not(:has(input, textarea, select, form)) {
+
+    background-color:
+
+      rgba(255, 255, 255, 0.88);
+
+  }
+
+}
+
+
+/* =========================================
+   REDUCED MOTION
+   ========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .jp-cursor-glow {
+
+    display: none;
+
+  }
+
+  [data-jp-tilt="true"] {
+
+    transform: none !important;
+
+  }
+
+}

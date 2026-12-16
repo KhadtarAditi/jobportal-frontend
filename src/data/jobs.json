@@ -1,0 +1,233 @@
+[
+  {
+    "job_id": 1,
+    "company_id": 1,
+    "recruiter_id": 1,
+    "category_id": 1,
+    "job_title": "Java Developer",
+    "job_description": "We are looking for a motivated Java Developer with strong communication, problem-solving and teamwork skills.",
+    "location": "Mumbai",
+    "salary": 315000,
+    "job_type": "Full-time"
+  },
+  {
+    "job_id": 2,
+    "company_id": 2,
+    "recruiter_id": 2,
+    "category_id": 2,
+    "job_title": "Data Analyst",
+    "job_description": "We are looking for a motivated Data Analyst with strong communication, problem-solving and teamwork skills.",
+    "location": "Pune",
+    "salary": 330000,
+    "job_type": "Full-time"
+  },
+  {
+    "job_id": 3,
+    "company_id": 3,
+    "recruiter_id": 3,
+    "category_id": 3,
+    "job_title": "Cloud Engineer",
+    "job_description": "We are looking for a motivated Cloud Engineer with strong communication, problem-solving and teamwork skills.",
+    "location": "Navi Mumbai",
+    "salary": 345000,
+    "job_type": "Full-time"
+  },
+  {
+    "job_id": 4,
+    "company_id": 4,
+    "recruiter_id": 4,
+    "category_id": 4,
+    "job_title": "UI Designer",
+    "job_description": "We are looking for a motivated UI Designer with strong communication, problem-solving and teamwork skills.",
+    "location": "Mumbai",
+    "salary": 360000,
+    "job_type": "Full-time"
+  },
+  {
+    "job_id": 5,
+    "company_id": 5,
+    "recruiter_id": 5,
+    "category_id": 5,
+    "job_title": "Security Analyst",
+    "job_description": "We are looking for a motivated Security Analyst with strong communication, problem-solving and teamwork skills.",
+    "location": "Pune",
+    "salary": 375000,
+    "job_type": "Full-time"
+  },
+  {
+    "job_id": 6,
+    "company_id": 6,
+    "recruiter_id": 6,
+    "category_id": 6,
+    "job_title": "HR Associate",
+    "job_description": "We are looking for a motivated HR Associate with strong communication, problem-solving and teamwork skills.",
+    "location": "Thane",
+    "salary": 390000,
+    "job_type": "Full-time"
+  },
+  {
+    "job_id": 7,
+    "company_id": 7,
+    "recruiter_id": 7,
+    "category_id": 7,
+    "job_title": "Business Analyst",
+    "job_description": "We are looking for a motivated Business Analyst with strong communication, problem-solving and teamwork skills.",
+    "location": "Mumbai",
+    "salary": 405000,
+    "job_type": "Full-time"
+  },
+  {
+    "job_id": 8,
+    "company_id": 1,
+    "recruiter_id": 1,
+    "category_id": 1,
+    "job_title": "Python Developer",
+    "job_description": "We are looking for a motivated Python Developer with strong communication, problem-solving and teamwork skills.",
+    "location": "Mumbai",
+    "salary": 450000,
+    "job_type": "Full-time"
+  },
+  {
+    "job_id": 9,
+    "company_id": 2,
+    "recruiter_id": 2,
+    "category_id": 2,
+    "job_title": "Data Scientist",
+    "job_description": "We are looking for a motivated Data Scientist with strong communication, problem-solving and teamwork skills.",
+    "location": "Pune",
+    "salary": 650000,
+    "job_type": "Full-time"
+  },
+  {
+    "job_id": 10,
+    "company_id": 3,
+    "recruiter_id": 3,
+    "category_id": 3,
+    "job_title": "DevOps Engineer",
+    "job_description": "We are looking for a motivated DevOps Engineer with strong communication, problem-solving and teamwork skills.",
+    "location": "Navi Mumbai",
+    "salary": 600000,
+    "job_type": "Full-time"
+  },
+  {
+    "job_id": 11,
+    "company_id": 4,
+    "recruiter_id": 4,
+    "category_id": 4,
+    "job_title": "UX Researcher",
+    "job_description": "We are looking for a motivated UX Researcher with strong communication, problem-solving and teamwork skills.",
+    "location": "Mumbai",
+    "salary": 420000,
+    "job_type": "Full-time"
+  },
+  {
+    "job_id": 12,
+    "company_id": 5,
+    "recruiter_id": 5,
+    "category_id": 5,
+    "job_title": "SOC Analyst",
+    "job_description": "We are looking for a motivated SOC Analyst with strong communication, problem-solving and teamwork skills.",
+    "location": "Pune",
+    "salary": 480000,
+    "job_type": "Full-time"
+  },
+  {
+    "job_id": 13,
+    "company_id": 6,
+    "recruiter_id": 6,
+    "category_id": 6,
+    "job_title": "HR Intern",
+    "job_description": "We are looking for a motivated HR Intern with strong communication, problem-solving and teamwork skills.",
+    "location": "Thane",
+    "salary": 180000,
+    "job_type": "Internship"
+  },
+  {
+    "job_id": 14,
+    "company_id": 7,
+    "recruiter_id": 7,
+    "category_id": 7,
+    "job_title": "Product Analyst",
+    "job_description": "We are looking for a motivated Product Analyst with strong communication, problem-solving and teamwork skills.",
+    "location": "Mumbai",
+    "salary": 500000,
+    "job_type": "Full-time"
+  },
+  {
+    "job_id": 15,
+    "company_id": 1,
+    "recruiter_id": 1,
+    "category_id": 1,
+    "job_title": "Frontend Developer",
+    "job_description": "We are looking for a motivated Frontend Developer with strong communication, problem-solving and teamwork skills.",
+    "location": "Mumbai",
+    "salary": 400000,
+    "job_type": "Full-time"
+  },
+  {
+    "job_id": 16,
+    "company_id": 2,
+    "recruiter_id": 2,
+    "category_id": 2,
+    "job_title": "Machine Learning Intern",
+    "job_description": "We are looking for a motivated Machine Learning Intern with strong communication, problem-solving and teamwork skills.",
+    "location": "Pune",
+    "salary": 240000,
+    "job_type": "Internship"
+  },
+  {
+    "job_id": 17,
+    "company_id": 3,
+    "recruiter_id": 3,
+    "category_id": 3,
+    "job_title": "AWS Engineer",
+    "job_description": "We are looking for a motivated AWS Engineer with strong communication, problem-solving and teamwork skills.",
+    "location": "Navi Mumbai",
+    "salary": 700000,
+    "job_type": "Full-time"
+  },
+  {
+    "job_id": 18,
+    "company_id": 4,
+    "recruiter_id": 4,
+    "category_id": 4,
+    "job_title": "Graphic Designer",
+    "job_description": "We are looking for a motivated Graphic Designer with strong communication, problem-solving and teamwork skills.",
+    "location": "Mumbai",
+    "salary": 300000,
+    "job_type": "Full-time"
+  },
+  {
+    "job_id": 19,
+    "company_id": 5,
+    "recruiter_id": 5,
+    "category_id": 5,
+    "job_title": "Network Engineer",
+    "job_description": "We are looking for a motivated Network Engineer with strong communication, problem-solving and teamwork skills.",
+    "location": "Pune",
+    "salary": 450000,
+    "job_type": "Full-time"
+  },
+  {
+    "job_id": 20,
+    "company_id": 6,
+    "recruiter_id": 6,
+    "category_id": 6,
+    "job_title": "Talent Acquisition Executive",
+    "job_description": "We are looking for a motivated Talent Acquisition Executive with strong communication, problem-solving and teamwork skills.",
+    "location": "Thane",
+    "salary": 380000,
+    "job_type": "Full-time"
+  },
+  {
+    "job_id": 21,
+    "company_id": 7,
+    "recruiter_id": 7,
+    "category_id": 7,
+    "job_title": "Project Coordinator",
+    "job_description": "We are looking for a motivated Project Coordinator with strong communication, problem-solving and teamwork skills.",
+    "location": "Mumbai",
+    "salary": 420000,
+    "job_type": "Full-time"
+  }
+]

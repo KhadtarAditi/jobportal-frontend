@@ -1,0 +1,86 @@
+[
+  {
+    "company_id": 1,
+    "company_name": "Nexa Technologies",
+    "email": "company1@example.com",
+    "phone": null,
+    "website": null,
+    "industry": "Information Technology",
+    "company_size": "51-200",
+    "address": "Mumbai",
+    "company_description": "Nexa Technologies is a fictional company created for the JobPortal demonstration.",
+    "created_at": "2026-12-15 09:00:00"
+  },
+  {
+    "company_id": 2,
+    "company_name": "BluePeak Analytics",
+    "email": "company2@example.com",
+    "phone": null,
+    "website": null,
+    "industry": "Data Analytics",
+    "company_size": "51-200",
+    "address": "Pune",
+    "company_description": "BluePeak Analytics is a fictional company created for the JobPortal demonstration.",
+    "created_at": "2026-12-15 09:00:00"
+  },
+  {
+    "company_id": 3,
+    "company_name": "CloudBridge Systems",
+    "email": "company3@example.com",
+    "phone": null,
+    "website": null,
+    "industry": "Cloud Computing",
+    "company_size": "51-200",
+    "address": "Navi Mumbai",
+    "company_description": "CloudBridge Systems is a fictional company created for the JobPortal demonstration.",
+    "created_at": "2026-12-15 09:00:00"
+  },
+  {
+    "company_id": 4,
+    "company_name": "PixelForge Studio",
+    "email": "company4@example.com",
+    "phone": null,
+    "website": null,
+    "industry": "Design",
+    "company_size": "51-200",
+    "address": "Mumbai",
+    "company_description": "PixelForge Studio is a fictional company created for the JobPortal demonstration.",
+    "created_at": "2026-12-15 09:00:00"
+  },
+  {
+    "company_id": 5,
+    "company_name": "GreenGrid Solutions",
+    "email": "company5@example.com",
+    "phone": null,
+    "website": null,
+    "industry": "Cybersecurity",
+    "company_size": "51-200",
+    "address": "Pune",
+    "company_description": "GreenGrid Solutions is a fictional company created for the JobPortal demonstration.",
+    "created_at": "2026-12-15 09:00:00"
+  },
+  {
+    "company_id": 6,
+    "company_name": "DataSpring Labs",
+    "email": "company6@example.com",
+    "phone": null,
+    "website": null,
+    "industry": "Human Resources",
+    "company_size": "51-200",
+    "address": "Thane",
+    "company_description": "DataSpring Labs is a fictional company created for the JobPortal demonstration.",
+    "created_at": "2026-12-15 09:00:00"
+  },
+  {
+    "company_id": 7,
+    "company_name": "BrightPath Consulting",
+    "email": "company7@example.com",
+    "phone": null,
+    "website": null,
+    "industry": "Consulting",
+    "company_size": "51-200",
+    "address": "Mumbai",
+    "company_description": "BrightPath Consulting is a fictional company created for the JobPortal demonstration.",
+    "created_at": "2026-12-15 09:00:00"
+  }
+]

@@ -1,0 +1,167 @@
+[
+  {
+    "seeker_id": 1,
+    "user_id": 1,
+    "first_name": "Aarav",
+    "last_name": "Demo",
+    "date_of_birth": "2004-05-15",
+    "gender": null,
+    "address": "Mumbai",
+    "experience_years": 0,
+    "qualification": "BE Computer Engineering"
+  },
+  {
+    "seeker_id": 2,
+    "user_id": 2,
+    "first_name": "Anaya",
+    "last_name": "Demo",
+    "date_of_birth": "2004-05-15",
+    "gender": null,
+    "address": "Pune",
+    "experience_years": 1,
+    "qualification": "BTech"
+  },
+  {
+    "seeker_id": 3,
+    "user_id": 3,
+    "first_name": "Vivaan",
+    "last_name": "Demo",
+    "date_of_birth": "2004-05-15",
+    "gender": null,
+    "address": "Thane",
+    "experience_years": 2,
+    "qualification": "BSc IT"
+  },
+  {
+    "seeker_id": 4,
+    "user_id": 4,
+    "first_name": "Diya",
+    "last_name": "Demo",
+    "date_of_birth": "2004-05-15",
+    "gender": null,
+    "address": "Navi Mumbai",
+    "experience_years": 3,
+    "qualification": "MBA"
+  },
+  {
+    "seeker_id": 5,
+    "user_id": 5,
+    "first_name": "Arjun",
+    "last_name": "Demo",
+    "date_of_birth": "2004-05-15",
+    "gender": null,
+    "address": "Mumbai",
+    "experience_years": 0,
+    "qualification": "MCA"
+  },
+  {
+    "seeker_id": 6,
+    "user_id": 6,
+    "first_name": "Isha",
+    "last_name": "Demo",
+    "date_of_birth": "2004-05-15",
+    "gender": null,
+    "address": "Pune",
+    "experience_years": 1,
+    "qualification": "BE Computer Engineering"
+  },
+  {
+    "seeker_id": 7,
+    "user_id": 7,
+    "first_name": "Reyansh",
+    "last_name": "Demo",
+    "date_of_birth": "2004-05-15",
+    "gender": null,
+    "address": "Thane",
+    "experience_years": 2,
+    "qualification": "BTech"
+  },
+  {
+    "seeker_id": 8,
+    "user_id": 8,
+    "first_name": "Meera",
+    "last_name": "Demo",
+    "date_of_birth": "2004-05-15",
+    "gender": null,
+    "address": "Navi Mumbai",
+    "experience_years": 3,
+    "qualification": "BSc IT"
+  },
+  {
+    "seeker_id": 9,
+    "user_id": 9,
+    "first_name": "Kabir",
+    "last_name": "Demo",
+    "date_of_birth": "2004-05-15",
+    "gender": null,
+    "address": "Mumbai",
+    "experience_years": 0,
+    "qualification": "MBA"
+  },
+  {
+    "seeker_id": 10,
+    "user_id": 10,
+    "first_name": "Sara",
+    "last_name": "Demo",
+    "date_of_birth": "2004-05-15",
+    "gender": null,
+    "address": "Pune",
+    "experience_years": 1,
+    "qualification": "MCA"
+  },
+  {
+    "seeker_id": 11,
+    "user_id": 11,
+    "first_name": "Rohan",
+    "last_name": "Demo",
+    "date_of_birth": "2004-05-15",
+    "gender": null,
+    "address": "Thane",
+    "experience_years": 2,
+    "qualification": "BE Computer Engineering"
+  },
+  {
+    "seeker_id": 12,
+    "user_id": 12,
+    "first_name": "Tara",
+    "last_name": "Demo",
+    "date_of_birth": "2004-05-15",
+    "gender": null,
+    "address": "Navi Mumbai",
+    "experience_years": 3,
+    "qualification": "BTech"
+  },
+  {
+    "seeker_id": 13,
+    "user_id": 13,
+    "first_name": "Advik",
+    "last_name": "Demo",
+    "date_of_birth": "2004-05-15",
+    "gender": null,
+    "address": "Mumbai",
+    "experience_years": 0,
+    "qualification": "BSc IT"
+  },
+  {
+    "seeker_id": 14,
+    "user_id": 14,
+    "first_name": "Myra",
+    "last_name": "Demo",
+    "date_of_birth": "2004-05-15",
+    "gender": null,
+    "address": "Pune",
+    "experience_years": 1,
+    "qualification": "MBA"
+  },
+  {
+    "seeker_id": 15,
+    "user_id": 15,
+    "first_name": "Neel",
+    "last_name": "Demo",
+    "date_of_birth": "2004-05-15",
+    "gender": null,
+    "address": "Thane",
+    "experience_years": 2,
+    "qualification": "MCA"
+  }
+]

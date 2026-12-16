@@ -1,0 +1,692 @@
+@import "tailwindcss";
+
+/* =========================================
+   JOBPORTAL - SOFT AURORA DESIGN SYSTEM
+   ========================================= */
+
+@theme {
+
+  /* BRAND COLORS */
+
+  --color-brand-50: #fff8fa;
+  --color-brand-100: #f4dce5;
+  --color-brand-200: #e8dff5;
+  --color-brand-300: #d5b5d8;
+  --color-brand-400: #b58bb9;
+  --color-brand-500: #9c749f;
+  --color-brand-600: #795478;
+  --color-brand-700: #674566;
+  --color-brand-800: #523650;
+  --color-brand-900: #382c3b;
+  --color-brand-950: #291f2c;
+
+  /* REPLACE DEFAULT BLUE */
+
+  --color-blue-50: #fff8fa;
+  --color-blue-100: #f4dce5;
+  --color-blue-200: #e8dff5;
+  --color-blue-300: #d5b5d8;
+  --color-blue-400: #b58bb9;
+  --color-blue-500: #9c749f;
+  --color-blue-600: #795478;
+  --color-blue-700: #674566;
+  --color-blue-800: #523650;
+  --color-blue-900: #382c3b;
+  --color-blue-950: #291f2c;
+
+  /* REPLACE DEFAULT INDIGO */
+
+  --color-indigo-50: #f9f5fd;
+  --color-indigo-100: #e8dff5;
+  --color-indigo-200: #dfcdeb;
+  --color-indigo-300: #d5b5d8;
+  --color-indigo-400: #b58bb9;
+  --color-indigo-500: #9c749f;
+  --color-indigo-600: #795478;
+  --color-indigo-700: #674566;
+  --color-indigo-800: #523650;
+  --color-indigo-900: #382c3b;
+  --color-indigo-950: #291f2c;
+
+  /* SOFT NEUTRALS */
+
+  --color-slate-50: #fff8fa;
+  --color-slate-100: #f8eff5;
+  --color-slate-200: #eadce8;
+  --color-slate-300: #d5b5d8;
+  --color-slate-400: #a491a7;
+  --color-slate-500: #75647b;
+  --color-slate-600: #6b5d70;
+  --color-slate-700: #59485f;
+  --color-slate-800: #49394d;
+  --color-slate-900: #382c3b;
+  --color-slate-950: #291f2c;
+
+  --font-sans: "Segoe UI", Arial, sans-serif;
+}
+
+/* =========================================
+   GLOBAL DESIGN TOKENS
+   ========================================= */
+
+:root {
+
+  font-family:
+    "Segoe UI",
+    Arial,
+    sans-serif;
+
+  color: #382c3b;
+
+  background-color: #fff8fa;
+
+  font-synthesis: none;
+
+  text-rendering: optimizeLegibility;
+
+  -webkit-font-smoothing: antialiased;
+
+  -moz-osx-font-smoothing: grayscale;
+
+  --primary-color: #795478;
+
+  --primary-hover: #674566;
+
+  --secondary-color: #e8dff5;
+
+  --accent-color: #f4dce5;
+
+  --background-color: #fff8fa;
+
+  --border-color: #d5b5d8;
+
+  --text-color: #382c3b;
+
+  --muted-text: #6b5d70;
+
+  --card-background: #ffffff;
+}
+
+/* =========================================
+   AMBIENT ANIMATION KEYFRAMES
+   ========================================= */
+
+@keyframes aurora-mesh {
+
+  0%, 100% {
+
+    transform:
+      translate3d(0, 0, 0)
+      scale(1.05)
+      rotate(0deg);
+
+  }
+
+  35% {
+
+    transform:
+      translate3d(3%, -3%, 0)
+      scale(1.13)
+      rotate(3deg);
+
+  }
+
+  70% {
+
+    transform:
+      translate3d(-3%, 3%, 0)
+      scale(1.16)
+      rotate(-3deg);
+
+  }
+
+}
+
+@keyframes aurora-orbits {
+
+  0%, 100% {
+
+    transform:
+      translate3d(0, 0, 0);
+
+    opacity: 0.65;
+
+  }
+
+  50% {
+
+    transform:
+      translate3d(-16px, 20px, 0);
+
+    opacity: 1;
+
+  }
+}
+
+@keyframes aurora-light-shift {
+
+  0%, 100% {
+
+    background-position: 0% 50%;
+
+  }
+
+  50% {
+
+    background-position: 100% 50%;
+
+  }
+}
+
+/* =========================================
+   BASE LAYOUT
+   ========================================= */
+
+html {
+
+  scroll-behavior: smooth;
+
+  overflow-x: clip;
+
+}
+
+body {
+
+  margin: 0;
+
+  min-width: 320px;
+
+  min-height: 100vh;
+
+  position: relative;
+
+  isolation: isolate;
+
+  color: #382c3b;
+
+  background:
+    linear-gradient(
+      125deg,
+
+      #fff8fa 0%,
+
+      #faf5fc 30%,
+
+      #fff5f8 60%,
+
+      #f8f3ff 85%,
+
+      #fff8fa 100%
+    );
+
+  background-size: 300% 300%;
+
+  animation:
+
+    aurora-light-shift
+
+    35s
+
+    ease-in-out
+
+    infinite;
+
+}
+
+#root {
+
+  min-height: 100vh;
+
+  background-color: transparent;
+
+}
+
+/* =========================================
+   LAYER 1 - SOFT AURORA MESH
+   ========================================= */
+
+body::before {
+
+  content: "";
+
+  position: fixed;
+
+  inset: -15%;
+
+  z-index: -2;
+
+  pointer-events: none;
+
+  background:
+
+    radial-gradient(
+      ellipse at 14% 16%,
+
+      rgba(244, 220, 229, 0.95),
+
+      transparent 43%
+    ),
+
+    radial-gradient(
+      ellipse at 86% 20%,
+
+      rgba(232, 223, 245, 0.95),
+
+      transparent 43%
+    ),
+
+    radial-gradient(
+      ellipse at 95% 85%,
+
+      rgba(213, 181, 216, 0.45),
+
+      transparent 37%
+    ),
+
+    radial-gradient(
+      ellipse at 9% 90%,
+
+      rgba(232, 223, 245, 0.75),
+
+      transparent 42%
+    ),
+
+    radial-gradient(
+      ellipse at 50% 45%,
+
+      rgba(255, 255, 255, 0.85),
+
+      transparent 37%
+    );
+
+  animation:
+
+    aurora-mesh
+
+    32s
+
+    ease-in-out
+
+    infinite;
+
+  will-change: transform;
+
+}
+
+/* =========================================
+   LAYER 2 - FINE ORBITAL LINES
+   AND SOFT AMBIENT LIGHT
+   ========================================= */
+
+body::after {
+
+  content: "";
+
+  position: fixed;
+
+  inset: -3%;
+
+  z-index: -1;
+
+  pointer-events: none;
+
+  background-image:
+
+    /* TOP RIGHT ORBITAL LINES */
+
+    radial-gradient(
+      ellipse at 96% 3%,
+
+      transparent 37.8%,
+
+      rgba(121, 84, 120, 0.095) 38%,
+
+      transparent 38.2%,
+
+      transparent 43%,
+
+      rgba(121, 84, 120, 0.07) 43.2%,
+
+      transparent 43.4%,
+
+      transparent 49%,
+
+      rgba(121, 84, 120, 0.05) 49.2%,
+
+      transparent 49.4%
+    ),
+
+    /* BOTTOM LEFT ORBITAL LINES */
+
+    radial-gradient(
+      ellipse at 0% 100%,
+
+      transparent 23.8%,
+
+      rgba(181, 139, 185, 0.13) 24%,
+
+      transparent 24.2%,
+
+      transparent 30%,
+
+      rgba(181, 139, 185, 0.09) 30.2%,
+
+      transparent 30.4%
+    ),
+
+    /* SOFT LIGHT SPOTS */
+
+    radial-gradient(
+      circle at 12% 26%,
+
+      rgba(255, 255, 255, 0.7),
+
+      transparent 4%
+    ),
+
+    radial-gradient(
+      circle at 85% 66%,
+
+      rgba(255, 255, 255, 0.65),
+
+      transparent 5%
+    ),
+
+    /* VERY FINE SPARKLES */
+
+    radial-gradient(
+      circle at 18% 16%,
+
+      rgba(121, 84, 120, 0.15) 1.5px,
+
+      transparent 2.5px
+    ),
+
+    radial-gradient(
+      circle at 82% 24%,
+
+      rgba(181, 139, 185, 0.26) 2px,
+
+      transparent 3px
+    ),
+
+    radial-gradient(
+      circle at 91% 73%,
+
+      rgba(181, 139, 185, 0.22) 2px,
+
+      transparent 3px
+    ),
+
+    radial-gradient(
+      circle at 24% 86%,
+
+      rgba(181, 139, 185, 0.18) 1.5px,
+
+      transparent 3px
+    );
+
+  animation:
+
+    aurora-orbits
+
+    22s
+
+    ease-in-out
+
+    infinite;
+
+  will-change: transform, opacity;
+
+}
+
+/* =========================================
+   DISPLAY ANIMATIONS BEHIND PAGE LAYOUTS
+   ========================================= */
+
+/*
+   Preserve cards and form backgrounds.
+
+   Make only main page surfaces transparent
+   so the ambient background remains visible.
+*/
+
+#root > :is(div, main):not(.jp-cursor-glow):not(.jp-ripple-layer) {
+
+  background-color: transparent;
+
+}
+
+#root main.bg-slate-50,
+
+#root main[class~="bg-[#FFF8FA]"],
+
+#root main[class~="bg-[#fff8fa]"],
+
+#root main > :is(div, section).bg-slate-50,
+
+#root main > :is(div, section)[class~="bg-[#FFF8FA]"],
+
+#root main > :is(div, section)[class~="bg-[#fff8fa]"] {
+
+  background-color: transparent;
+
+}
+
+/* Public homepage background */
+
+#root div[class~="bg-[#FFF8FA]"]:has(h1.editorial-heading) {
+
+  background-color: transparent;
+
+}
+
+/* =========================================
+   SOPHISTICATED GLASS NAVIGATION
+   ========================================= */
+
+header {
+
+  backdrop-filter: blur(18px);
+
+  -webkit-backdrop-filter: blur(18px);
+
+}
+
+/* =========================================
+   FORM ELEMENTS
+   ========================================= */
+
+button,
+
+input,
+
+select,
+
+textarea {
+
+  font: inherit;
+
+}
+
+button:not(:disabled) {
+
+  cursor: pointer;
+
+}
+
+button:disabled {
+
+  cursor: not-allowed;
+
+}
+
+button,
+
+a,
+
+input,
+
+select,
+
+textarea {
+
+  transition:
+
+    background-color 220ms ease,
+
+    border-color 220ms ease,
+
+    color 220ms ease,
+
+    box-shadow 250ms ease,
+
+    transform 250ms ease;
+
+}
+
+/* =========================================
+   PREMIUM TEXT SELECTION
+   ========================================= */
+
+::selection {
+
+  background-color: #d5b5d8;
+
+  color: #382c3b;
+
+}
+
+/* =========================================
+   ACCESSIBLE FOCUS
+   ========================================= */
+
+:where(
+
+  button,
+
+  a,
+
+  input,
+
+  select,
+
+  textarea
+
+):focus-visible {
+
+  outline: 2px solid #795478;
+
+  outline-offset: 3px;
+
+}
+
+input::placeholder,
+
+textarea::placeholder {
+
+  color: #75647b;
+
+}
+
+/* =========================================
+   PASTEL SCROLLBAR
+   ========================================= */
+
+::-webkit-scrollbar {
+
+  width: 8px;
+
+  height: 8px;
+
+}
+
+::-webkit-scrollbar-track {
+
+  background: #fff8fa;
+
+}
+
+::-webkit-scrollbar-thumb {
+
+  background:
+    linear-gradient(
+      #d5b5d8,
+      #b58bb9
+    );
+
+  border-radius: 999px;
+
+}
+
+::-webkit-scrollbar-thumb:hover {
+
+  background: #795478;
+
+}
+
+/* =========================================
+   RESPONSIVE AMBIENT BACKGROUND
+   ========================================= */
+
+@media (max-width: 768px) {
+
+  body::before {
+
+    inset: -8%;
+
+    opacity: 0.8;
+
+    animation-duration: 40s;
+
+  }
+
+  body::after {
+
+    opacity: 0.5;
+
+    animation-duration: 28s;
+
+  }
+
+}
+
+/* =========================================
+   ACCESSIBILITY - REDUCED MOTION
+   ========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  html {
+
+    scroll-behavior: auto;
+
+  }
+
+  body,
+
+  body::before,
+
+  body::after {
+
+    animation: none !important;
+
+    transform: none !important;
+
+  }
+
+  *,
+
+  *::before,
+
+  *::after {
+
+    animation-duration: 0.01ms !important;
+
+    animation-delay: 0ms !important;
+
+    transition-duration: 0.01ms !important;
+
+  }
+
+}

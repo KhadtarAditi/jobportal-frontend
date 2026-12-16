@@ -1,0 +1,167 @@
+[
+  {
+    "notification_id": 1,
+    "user_id": 1,
+    "title": "Application Update",
+    "message": "Check your dashboard for your demo application status.",
+    "notification_type": "application",
+    "is_read": false,
+    "related_id": 1,
+    "created_at": "2026-12-15 09:00:00",
+    "read_at": null
+  },
+  {
+    "notification_id": 2,
+    "user_id": 2,
+    "title": "Application Update",
+    "message": "Check your dashboard for your demo application status.",
+    "notification_type": "application",
+    "is_read": false,
+    "related_id": 2,
+    "created_at": "2026-12-15 09:00:00",
+    "read_at": null
+  },
+  {
+    "notification_id": 3,
+    "user_id": 3,
+    "title": "Application Update",
+    "message": "Check your dashboard for your demo application status.",
+    "notification_type": "application",
+    "is_read": false,
+    "related_id": 3,
+    "created_at": "2026-12-15 09:00:00",
+    "read_at": null
+  },
+  {
+    "notification_id": 4,
+    "user_id": 4,
+    "title": "Application Update",
+    "message": "Check your dashboard for your demo application status.",
+    "notification_type": "application",
+    "is_read": false,
+    "related_id": 4,
+    "created_at": "2026-12-15 09:00:00",
+    "read_at": null
+  },
+  {
+    "notification_id": 5,
+    "user_id": 5,
+    "title": "Application Update",
+    "message": "Check your dashboard for your demo application status.",
+    "notification_type": "application",
+    "is_read": false,
+    "related_id": 5,
+    "created_at": "2026-12-15 09:00:00",
+    "read_at": null
+  },
+  {
+    "notification_id": 6,
+    "user_id": 6,
+    "title": "Application Update",
+    "message": "Check your dashboard for your demo application status.",
+    "notification_type": "application",
+    "is_read": false,
+    "related_id": 6,
+    "created_at": "2026-12-15 09:00:00",
+    "read_at": null
+  },
+  {
+    "notification_id": 7,
+    "user_id": 7,
+    "title": "Application Update",
+    "message": "Check your dashboard for your demo application status.",
+    "notification_type": "application",
+    "is_read": false,
+    "related_id": 7,
+    "created_at": "2026-12-15 09:00:00",
+    "read_at": null
+  },
+  {
+    "notification_id": 8,
+    "user_id": 8,
+    "title": "Application Update",
+    "message": "Check your dashboard for your demo application status.",
+    "notification_type": "application",
+    "is_read": false,
+    "related_id": 8,
+    "created_at": "2026-12-15 09:00:00",
+    "read_at": null
+  },
+  {
+    "notification_id": 9,
+    "user_id": 9,
+    "title": "Application Update",
+    "message": "Check your dashboard for your demo application status.",
+    "notification_type": "application",
+    "is_read": false,
+    "related_id": 9,
+    "created_at": "2026-12-15 09:00:00",
+    "read_at": null
+  },
+  {
+    "notification_id": 10,
+    "user_id": 10,
+    "title": "Application Update",
+    "message": "Check your dashboard for your demo application status.",
+    "notification_type": "application",
+    "is_read": false,
+    "related_id": 10,
+    "created_at": "2026-12-15 09:00:00",
+    "read_at": null
+  },
+  {
+    "notification_id": 11,
+    "user_id": 11,
+    "title": "Application Update",
+    "message": "Check your dashboard for your demo application status.",
+    "notification_type": "application",
+    "is_read": false,
+    "related_id": 11,
+    "created_at": "2026-12-15 09:00:00",
+    "read_at": null
+  },
+  {
+    "notification_id": 12,
+    "user_id": 12,
+    "title": "Application Update",
+    "message": "Check your dashboard for your demo application status.",
+    "notification_type": "application",
+    "is_read": false,
+    "related_id": 12,
+    "created_at": "2026-12-15 09:00:00",
+    "read_at": null
+  },
+  {
+    "notification_id": 13,
+    "user_id": 13,
+    "title": "Application Update",
+    "message": "Check your dashboard for your demo application status.",
+    "notification_type": "application",
+    "is_read": false,
+    "related_id": 13,
+    "created_at": "2026-12-15 09:00:00",
+    "read_at": null
+  },
+  {
+    "notification_id": 14,
+    "user_id": 14,
+    "title": "Application Update",
+    "message": "Check your dashboard for your demo application status.",
+    "notification_type": "application",
+    "is_read": false,
+    "related_id": 14,
+    "created_at": "2026-12-15 09:00:00",
+    "read_at": null
+  },
+  {
+    "notification_id": 15,
+    "user_id": 15,
+    "title": "Application Update",
+    "message": "Check your dashboard for your demo application status.",
+    "notification_type": "application",
+    "is_read": false,
+    "related_id": 15,
+    "created_at": "2026-12-15 09:00:00",
+    "read_at": null
+  }
+]

@@ -1,0 +1,167 @@
+[
+  {
+    "application_id": 1,
+    "job_id": 1,
+    "seeker_id": 1,
+    "resume_id": 1,
+    "cover_letter": "I am interested in this opportunity and would like to apply.",
+    "application_status": "Applied",
+    "applied_at": "2026-12-15 09:00:00",
+    "updated_at": "2026-12-15 09:00:00",
+    "recruiter_notes": null
+  },
+  {
+    "application_id": 2,
+    "job_id": 2,
+    "seeker_id": 2,
+    "resume_id": 2,
+    "cover_letter": "I am interested in this opportunity and would like to apply.",
+    "application_status": "Shortlisted",
+    "applied_at": "2026-12-15 09:00:00",
+    "updated_at": "2026-12-15 09:00:00",
+    "recruiter_notes": null
+  },
+  {
+    "application_id": 3,
+    "job_id": 3,
+    "seeker_id": 3,
+    "resume_id": 3,
+    "cover_letter": "I am interested in this opportunity and would like to apply.",
+    "application_status": "Under Review",
+    "applied_at": "2026-12-15 09:00:00",
+    "updated_at": "2026-12-15 09:00:00",
+    "recruiter_notes": null
+  },
+  {
+    "application_id": 4,
+    "job_id": 4,
+    "seeker_id": 4,
+    "resume_id": 4,
+    "cover_letter": "I am interested in this opportunity and would like to apply.",
+    "application_status": "Rejected",
+    "applied_at": "2026-12-15 09:00:00",
+    "updated_at": "2026-12-15 09:00:00",
+    "recruiter_notes": null
+  },
+  {
+    "application_id": 5,
+    "job_id": 5,
+    "seeker_id": 5,
+    "resume_id": 5,
+    "cover_letter": "I am interested in this opportunity and would like to apply.",
+    "application_status": "Selected",
+    "applied_at": "2026-12-15 09:00:00",
+    "updated_at": "2026-12-15 09:00:00",
+    "recruiter_notes": null
+  },
+  {
+    "application_id": 6,
+    "job_id": 6,
+    "seeker_id": 6,
+    "resume_id": 6,
+    "cover_letter": "I am interested in this opportunity and would like to apply.",
+    "application_status": "Applied",
+    "applied_at": "2026-12-15 09:00:00",
+    "updated_at": "2026-12-15 09:00:00",
+    "recruiter_notes": null
+  },
+  {
+    "application_id": 7,
+    "job_id": 7,
+    "seeker_id": 7,
+    "resume_id": 7,
+    "cover_letter": "I am interested in this opportunity and would like to apply.",
+    "application_status": "Shortlisted",
+    "applied_at": "2026-12-15 09:00:00",
+    "updated_at": "2026-12-15 09:00:00",
+    "recruiter_notes": null
+  },
+  {
+    "application_id": 8,
+    "job_id": 8,
+    "seeker_id": 8,
+    "resume_id": 8,
+    "cover_letter": "I am interested in this opportunity and would like to apply.",
+    "application_status": "Under Review",
+    "applied_at": "2026-12-15 09:00:00",
+    "updated_at": "2026-12-15 09:00:00",
+    "recruiter_notes": null
+  },
+  {
+    "application_id": 9,
+    "job_id": 9,
+    "seeker_id": 9,
+    "resume_id": 9,
+    "cover_letter": "I am interested in this opportunity and would like to apply.",
+    "application_status": "Rejected",
+    "applied_at": "2026-12-15 09:00:00",
+    "updated_at": "2026-12-15 09:00:00",
+    "recruiter_notes": null
+  },
+  {
+    "application_id": 10,
+    "job_id": 10,
+    "seeker_id": 10,
+    "resume_id": 10,
+    "cover_letter": "I am interested in this opportunity and would like to apply.",
+    "application_status": "Selected",
+    "applied_at": "2026-12-15 09:00:00",
+    "updated_at": "2026-12-15 09:00:00",
+    "recruiter_notes": null
+  },
+  {
+    "application_id": 11,
+    "job_id": 11,
+    "seeker_id": 11,
+    "resume_id": 11,
+    "cover_letter": "I am interested in this opportunity and would like to apply.",
+    "application_status": "Applied",
+    "applied_at": "2026-12-15 09:00:00",
+    "updated_at": "2026-12-15 09:00:00",
+    "recruiter_notes": null
+  },
+  {
+    "application_id": 12,
+    "job_id": 12,
+    "seeker_id": 12,
+    "resume_id": 12,
+    "cover_letter": "I am interested in this opportunity and would like to apply.",
+    "application_status": "Shortlisted",
+    "applied_at": "2026-12-15 09:00:00",
+    "updated_at": "2026-12-15 09:00:00",
+    "recruiter_notes": null
+  },
+  {
+    "application_id": 13,
+    "job_id": 13,
+    "seeker_id": 13,
+    "resume_id": 13,
+    "cover_letter": "I am interested in this opportunity and would like to apply.",
+    "application_status": "Under Review",
+    "applied_at": "2026-12-15 09:00:00",
+    "updated_at": "2026-12-15 09:00:00",
+    "recruiter_notes": null
+  },
+  {
+    "application_id": 14,
+    "job_id": 14,
+    "seeker_id": 14,
+    "resume_id": 14,
+    "cover_letter": "I am interested in this opportunity and would like to apply.",
+    "application_status": "Rejected",
+    "applied_at": "2026-12-15 09:00:00",
+    "updated_at": "2026-12-15 09:00:00",
+    "recruiter_notes": null
+  },
+  {
+    "application_id": 15,
+    "job_id": 15,
+    "seeker_id": 15,
+    "resume_id": 15,
+    "cover_letter": "I am interested in this opportunity and would like to apply.",
+    "application_status": "Selected",
+    "applied_at": "2026-12-15 09:00:00",
+    "updated_at": "2026-12-15 09:00:00",
+    "recruiter_notes": null
+  }
+]

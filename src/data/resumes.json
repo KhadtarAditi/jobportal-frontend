@@ -1,0 +1,167 @@
+[
+  {
+    "resume_id": 1,
+    "seeker_id": 1,
+    "resume_title": "Aarav - Professional Resume",
+    "file_path": null,
+    "summary": "Motivated candidate seeking career opportunities.",
+    "experience": "Academic and fictional project experience.",
+    "education": "BE Computer Engineering",
+    "is_default": true,
+    "uploaded_at": "2026-12-15 09:00:00"
+  },
+  {
+    "resume_id": 2,
+    "seeker_id": 2,
+    "resume_title": "Anaya - Professional Resume",
+    "file_path": null,
+    "summary": "Motivated candidate seeking career opportunities.",
+    "experience": "Academic and fictional project experience.",
+    "education": "BTech",
+    "is_default": true,
+    "uploaded_at": "2026-12-15 09:00:00"
+  },
+  {
+    "resume_id": 3,
+    "seeker_id": 3,
+    "resume_title": "Vivaan - Professional Resume",
+    "file_path": null,
+    "summary": "Motivated candidate seeking career opportunities.",
+    "experience": "Academic and fictional project experience.",
+    "education": "BSc IT",
+    "is_default": true,
+    "uploaded_at": "2026-12-15 09:00:00"
+  },
+  {
+    "resume_id": 4,
+    "seeker_id": 4,
+    "resume_title": "Diya - Professional Resume",
+    "file_path": null,
+    "summary": "Motivated candidate seeking career opportunities.",
+    "experience": "Academic and fictional project experience.",
+    "education": "MBA",
+    "is_default": true,
+    "uploaded_at": "2026-12-15 09:00:00"
+  },
+  {
+    "resume_id": 5,
+    "seeker_id": 5,
+    "resume_title": "Arjun - Professional Resume",
+    "file_path": null,
+    "summary": "Motivated candidate seeking career opportunities.",
+    "experience": "Academic and fictional project experience.",
+    "education": "MCA",
+    "is_default": true,
+    "uploaded_at": "2026-12-15 09:00:00"
+  },
+  {
+    "resume_id": 6,
+    "seeker_id": 6,
+    "resume_title": "Isha - Professional Resume",
+    "file_path": null,
+    "summary": "Motivated candidate seeking career opportunities.",
+    "experience": "Academic and fictional project experience.",
+    "education": "BE Computer Engineering",
+    "is_default": true,
+    "uploaded_at": "2026-12-15 09:00:00"
+  },
+  {
+    "resume_id": 7,
+    "seeker_id": 7,
+    "resume_title": "Reyansh - Professional Resume",
+    "file_path": null,
+    "summary": "Motivated candidate seeking career opportunities.",
+    "experience": "Academic and fictional project experience.",
+    "education": "BTech",
+    "is_default": true,
+    "uploaded_at": "2026-12-15 09:00:00"
+  },
+  {
+    "resume_id": 8,
+    "seeker_id": 8,
+    "resume_title": "Meera - Professional Resume",
+    "file_path": null,
+    "summary": "Motivated candidate seeking career opportunities.",
+    "experience": "Academic and fictional project experience.",
+    "education": "BSc IT",
+    "is_default": true,
+    "uploaded_at": "2026-12-15 09:00:00"
+  },
+  {
+    "resume_id": 9,
+    "seeker_id": 9,
+    "resume_title": "Kabir - Professional Resume",
+    "file_path": null,
+    "summary": "Motivated candidate seeking career opportunities.",
+    "experience": "Academic and fictional project experience.",
+    "education": "MBA",
+    "is_default": true,
+    "uploaded_at": "2026-12-15 09:00:00"
+  },
+  {
+    "resume_id": 10,
+    "seeker_id": 10,
+    "resume_title": "Sara - Professional Resume",
+    "file_path": null,
+    "summary": "Motivated candidate seeking career opportunities.",
+    "experience": "Academic and fictional project experience.",
+    "education": "MCA",
+    "is_default": true,
+    "uploaded_at": "2026-12-15 09:00:00"
+  },
+  {
+    "resume_id": 11,
+    "seeker_id": 11,
+    "resume_title": "Rohan - Professional Resume",
+    "file_path": null,
+    "summary": "Motivated candidate seeking career opportunities.",
+    "experience": "Academic and fictional project experience.",
+    "education": "BE Computer Engineering",
+    "is_default": true,
+    "uploaded_at": "2026-12-15 09:00:00"
+  },
+  {
+    "resume_id": 12,
+    "seeker_id": 12,
+    "resume_title": "Tara - Professional Resume",
+    "file_path": null,
+    "summary": "Motivated candidate seeking career opportunities.",
+    "experience": "Academic and fictional project experience.",
+    "education": "BTech",
+    "is_default": true,
+    "uploaded_at": "2026-12-15 09:00:00"
+  },
+  {
+    "resume_id": 13,
+    "seeker_id": 13,
+    "resume_title": "Advik - Professional Resume",
+    "file_path": null,
+    "summary": "Motivated candidate seeking career opportunities.",
+    "experience": "Academic and fictional project experience.",
+    "education": "BSc IT",
+    "is_default": true,
+    "uploaded_at": "2026-12-15 09:00:00"
+  },
+  {
+    "resume_id": 14,
+    "seeker_id": 14,
+    "resume_title": "Myra - Professional Resume",
+    "file_path": null,
+    "summary": "Motivated candidate seeking career opportunities.",
+    "experience": "Academic and fictional project experience.",
+    "education": "MBA",
+    "is_default": true,
+    "uploaded_at": "2026-12-15 09:00:00"
+  },
+  {
+    "resume_id": 15,
+    "seeker_id": 15,
+    "resume_title": "Neel - Professional Resume",
+    "file_path": null,
+    "summary": "Motivated candidate seeking career opportunities.",
+    "experience": "Academic and fictional project experience.",
+    "education": "MCA",
+    "is_default": true,
+    "uploaded_at": "2026-12-15 09:00:00"
+  }
+]

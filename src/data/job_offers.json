@@ -1,0 +1,57 @@
+[
+  {
+    "offer_id": 1,
+    "application_id": 3,
+    "company_id": 3,
+    "recruiter_id": 3,
+    "offered_salary": 345000,
+    "joining_date": "2027-01-15",
+    "offer_expiry_date": "2026-12-30",
+    "offer_status": "Pending",
+    "created_at": "2026-12-15 09:00:00"
+  },
+  {
+    "offer_id": 2,
+    "application_id": 6,
+    "company_id": 6,
+    "recruiter_id": 6,
+    "offered_salary": 390000,
+    "joining_date": "2027-01-15",
+    "offer_expiry_date": "2026-12-30",
+    "offer_status": "Pending",
+    "created_at": "2026-12-15 09:00:00"
+  },
+  {
+    "offer_id": 3,
+    "application_id": 9,
+    "company_id": 2,
+    "recruiter_id": 2,
+    "offered_salary": 650000,
+    "joining_date": "2027-01-15",
+    "offer_expiry_date": "2026-12-30",
+    "offer_status": "Pending",
+    "created_at": "2026-12-15 09:00:00"
+  },
+  {
+    "offer_id": 4,
+    "application_id": 12,
+    "company_id": 5,
+    "recruiter_id": 5,
+    "offered_salary": 480000,
+    "joining_date": "2027-01-15",
+    "offer_expiry_date": "2026-12-30",
+    "offer_status": "Pending",
+    "created_at": "2026-12-15 09:00:00"
+  },
+  {
+    "offer_id": 5,
+    "application_id": 15,
+    "company_id": 1,
+    "recruiter_id": 1,
+    "offered_salary": 400000,
+    "joining_date": "2027-01-15",
+    "offer_expiry_date": "2026-12-30",
+    "offer_status": "Pending",
+    "created_at": "2026-12-15 09:00:00"
+  }
+]

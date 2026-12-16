@@ -1,0 +1,921 @@
+/* =========================================
+   JOBPORTAL - PLAYFUL PREMIUM PASTEL THEME
+   ========================================= */
+
+:root {
+  --jp-blush: #fff8fa;
+  --jp-pink: #f4dce5;
+  --jp-lavender: #e8dff5;
+  --jp-mauve: #d5b5d8;
+  --jp-plum: #795478;
+  --jp-dark: #382c3b;
+
+  --jp-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* TYPOGRAPHY */
+
+.editorial-heading {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 500;
+  letter-spacing: -0.035em;
+}
+
+/* =========================================
+   ANIMATION KEYFRAMES
+   ========================================= */
+
+@keyframes jp-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes jp-soft-float {
+  0%, 100% {
+    transform: translate(0, 0);
+  }
+
+  50% {
+    transform: translate(16px, -22px);
+  }
+}
+
+@keyframes jp-shimmer {
+  from {
+    transform: translateX(-150%) skewX(-18deg);
+  }
+
+  to {
+    transform: translateX(150%) skewX(-18deg);
+  }
+}
+
+@keyframes jp-icon-bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  40% {
+    transform: translateY(-5px) scale(1.12);
+  }
+
+  70% {
+    transform: translateY(1px);
+  }
+}
+
+@keyframes jp-arrow-pop {
+  0% {
+    transform: translate(0, 0);
+  }
+
+  55% {
+    transform: translate(6px, -6px);
+  }
+
+  100% {
+    transform: translate(3px, -3px);
+  }
+}
+
+@keyframes jp-ripple {
+  from {
+    transform: scale(0);
+    opacity: 0.45;
+  }
+
+  to {
+    transform: scale(3);
+    opacity: 0;
+  }
+}
+
+@keyframes jp-gradient-flow {
+  0% {
+    background-position: 0% center;
+  }
+
+  100% {
+    background-position: 100% center;
+  }
+}
+
+@keyframes jp-scroll-reveal {
+  from {
+    opacity: 0.65;
+    translate: 0 16px;
+  }
+
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+/* =========================================
+   HERO BACKGROUND
+   ========================================= */
+
+section:has(h1.editorial-heading) {
+  position: relative;
+  isolation: isolate;
+}
+
+section:has(h1.editorial-heading)::before {
+  content: "";
+
+  position: absolute;
+
+  width: min(350px, 55vw);
+  height: min(350px, 55vw);
+
+  top: 3%;
+  left: 0;
+
+  border-radius: 50%;
+
+  background: radial-gradient(
+    circle,
+    rgba(244, 220, 229, 0.55),
+    transparent 72%
+  );
+
+  filter: blur(15px);
+
+  z-index: -1;
+
+  pointer-events: none;
+
+  animation: jp-soft-float 9s ease-in-out 2;
+}
+
+section:has(h1.editorial-heading)::after {
+  content: "";
+
+  position: absolute;
+
+  width: min(320px, 45vw);
+  height: min(320px, 45vw);
+
+  bottom: 0;
+  right: 0;
+
+  border-radius: 50%;
+
+  background: radial-gradient(
+    circle,
+    rgba(232, 223, 245, 0.7),
+    transparent 72%
+  );
+
+  filter: blur(20px);
+
+  z-index: -1;
+
+  pointer-events: none;
+
+  animation: jp-soft-float 10s ease-in-out 2 reverse;
+}
+
+/* Animated hero content */
+
+section:has(h1.editorial-heading) > div > div:first-child {
+  animation:
+    jp-fade-up 700ms var(--jp-ease) backwards;
+}
+
+section:has(h1.editorial-heading) aside {
+  animation:
+    jp-fade-up 850ms var(--jp-ease) 100ms backwards;
+}
+
+/* Animated gradient heading */
+
+h1.editorial-heading > span {
+  background: linear-gradient(
+    110deg,
+    #795478,
+    #a477a8,
+    #674566,
+    #795478
+  );
+
+  background-size: 220% auto;
+
+  background-clip: text;
+  -webkit-background-clip: text;
+
+  color: transparent;
+
+  animation:
+    jp-gradient-flow 5s ease-in-out 2 alternate;
+}
+
+/* =========================================
+   NAVBAR EFFECTS
+   ========================================= */
+
+header nav a {
+  position: relative;
+
+  transition:
+    background-color 250ms ease,
+    color 250ms ease,
+    transform 250ms var(--jp-ease);
+}
+
+header nav a::after {
+  content: "";
+
+  position: absolute;
+
+  left: 25%;
+  right: 25%;
+  bottom: 5px;
+
+  height: 2px;
+
+  border-radius: 999px;
+
+  background-color: var(--jp-plum);
+
+  transform: scaleX(0);
+
+  transition:
+    transform 300ms var(--jp-ease);
+
+  pointer-events: none;
+}
+
+header a.rounded-full,
+header button {
+  transition:
+    transform 300ms var(--jp-ease),
+    box-shadow 250ms ease,
+    background-color 250ms ease;
+}
+
+/* =========================================
+   CARDS
+   ========================================= */
+
+.pastel-card,
+.home-link-card {
+  position: relative;
+
+  background-color: white;
+
+  border: 1px solid #eadce8;
+
+  border-radius: 18px;
+
+  box-shadow:
+    0 4px 15px rgba(121, 84, 120, 0.05);
+
+  transition:
+    transform 350ms var(--jp-ease),
+    box-shadow 300ms ease,
+    border-color 250ms ease,
+    background-color 250ms ease;
+}
+
+.home-link-card,
+aside a.group {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Rising accent line */
+
+.home-link-card::before,
+aside a.group::before {
+  content: "";
+
+  position: absolute;
+
+  top: 20%;
+  bottom: 20%;
+  left: 0;
+
+  width: 3px;
+
+  background-color: var(--jp-plum);
+
+  border-radius: 0 4px 4px 0;
+
+  transform: scaleY(0);
+
+  transition:
+    transform 250ms var(--jp-ease);
+
+  pointer-events: none;
+}
+
+/* Card light reflection */
+
+.home-link-card::after,
+aside a.group::after {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background: linear-gradient(
+    110deg,
+    transparent 30%,
+    rgba(232, 223, 245, 0.24) 50%,
+    transparent 70%
+  );
+
+  transform: translateX(-150%);
+
+  pointer-events: none;
+}
+
+/* =========================================
+   LIVE JOB PREVIEW
+   ========================================= */
+
+aside:has(.editorial-heading) {
+  transition:
+    box-shadow 350ms ease,
+    background-color 350ms ease;
+}
+
+aside a.group {
+  transition:
+    transform 350ms var(--jp-ease),
+    box-shadow 300ms ease,
+    border-color 250ms ease;
+}
+
+aside a.group > div:first-child,
+.home-link-card > div:first-child > div:first-child {
+  transition:
+    transform 300ms var(--jp-ease),
+    background-color 250ms ease,
+    color 250ms ease;
+}
+
+/* =========================================
+   BUTTON EFFECTS
+   ========================================= */
+
+.pastel-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  padding: 12px 24px;
+
+  background-color: var(--jp-plum);
+  color: #ffffff;
+
+  border: 1px solid var(--jp-plum);
+  border-radius: 999px;
+
+  font-weight: 600;
+}
+
+.pastel-button,
+
+section:has(h1.editorial-heading) form button,
+
+section:has(.editorial-heading) a.rounded-full {
+  position: relative;
+
+  overflow: hidden;
+
+  transition:
+    transform 280ms var(--jp-ease),
+    background-color 250ms ease,
+    box-shadow 280ms ease,
+    color 250ms ease;
+}
+
+/* Button shine */
+
+.pastel-button::before,
+
+section:has(h1.editorial-heading) form button::before,
+
+section:has(.editorial-heading) a.rounded-full::before {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background: linear-gradient(
+    110deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.28) 50%,
+    transparent 70%
+  );
+
+  transform: translateX(-150%);
+
+  pointer-events: none;
+}
+
+/* Ripple feedback */
+
+.pastel-button::after,
+
+section:has(h1.editorial-heading) form button::after {
+  content: "";
+
+  position: absolute;
+
+  width: 80px;
+  height: 80px;
+
+  top: calc(50% - 40px);
+  left: calc(50% - 40px);
+
+  border-radius: 50%;
+
+  background-color: rgba(255, 255, 255, 0.36);
+
+  opacity: 0;
+
+  pointer-events: none;
+}
+
+.pastel-button:active:not(:disabled)::after,
+
+section:has(h1.editorial-heading)
+  form
+  button:active:not(:disabled)::after {
+  animation: jp-ripple 500ms ease-out;
+}
+
+.pastel-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* SECONDARY BUTTON */
+
+.pastel-button-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  background: white;
+  color: var(--jp-plum);
+
+  padding: 12px 24px;
+
+  border: 1px solid var(--jp-mauve);
+  border-radius: 999px;
+
+  font-weight: 600;
+
+  transition:
+    transform 280ms var(--jp-ease),
+    background-color 250ms ease,
+    box-shadow 250ms ease;
+}
+
+/* =========================================
+   SEARCH FORM
+   ========================================= */
+
+section:has(h1.editorial-heading) form {
+  transition:
+    border-color 250ms ease,
+    box-shadow 300ms ease,
+    transform 300ms var(--jp-ease);
+}
+
+section:has(h1.editorial-heading) form label {
+  border: 1px solid transparent;
+
+  transition:
+    background-color 250ms ease,
+    border-color 250ms ease,
+    box-shadow 250ms ease;
+}
+
+section:has(h1.editorial-heading) form:focus-within {
+  border-color: var(--jp-mauve);
+
+  box-shadow:
+    0 0 0 4px rgba(213, 181, 216, 0.25),
+    0 12px 28px rgba(121, 84, 120, 0.1);
+}
+
+section:has(h1.editorial-heading) form label:focus-within {
+  background-color: white;
+
+  border-color: var(--jp-mauve);
+}
+
+section:has(h1.editorial-heading) form input:focus-visible {
+  outline: none;
+}
+
+/* =========================================
+   ICON ANIMATIONS
+   ========================================= */
+
+.home-link-card svg,
+aside a.group svg,
+header svg,
+button svg,
+.pastel-button svg {
+  transition:
+    transform 280ms var(--jp-ease),
+    color 220ms ease;
+}
+
+/* =========================================
+   DESKTOP HOVER INTERACTIONS
+   ========================================= */
+
+@media (hover: hover) and (pointer: fine) {
+
+  /* Navigation */
+
+  header nav a:hover {
+    color: var(--jp-plum);
+
+    transform: translateY(-2px);
+  }
+
+  header nav a:hover::after {
+    transform: scaleX(1);
+  }
+
+  header a.rounded-full:hover,
+  header button:not(:disabled):hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+      0 6px 18px rgba(121, 84, 120, 0.13);
+  }
+
+  /* Interactive cards */
+
+  .pastel-card:hover,
+  .home-link-card:hover {
+    transform:
+      perspective(800px)
+      translateY(-6px)
+      rotateX(2deg)
+      rotateY(-1deg);
+
+    border-color: var(--jp-mauve);
+
+    background-color: #fffdfd;
+
+    box-shadow:
+      0 16px 35px rgba(121, 84, 120, 0.13);
+  }
+
+  .home-link-card:hover::before,
+  aside a.group:hover::before {
+    transform: scaleY(1);
+  }
+
+  .home-link-card:hover::after,
+  aside a.group:hover::after {
+    animation:
+      jp-shimmer 700ms var(--jp-ease);
+  }
+
+  /* Featured jobs */
+
+  aside a.group:hover {
+    transform:
+      translateY(-4px)
+      scale(1.015);
+
+    border-color: var(--jp-mauve);
+
+    box-shadow:
+      0 10px 22px rgba(121, 84, 120, 0.13);
+  }
+
+  aside:has(.editorial-heading):hover {
+    box-shadow:
+      0 18px 42px rgba(121, 84, 120, 0.08);
+  }
+
+  /* Card icons */
+
+  aside a.group:hover > div:first-child,
+
+  .home-link-card:hover
+    > div:first-child
+    > div:first-child {
+    transform:
+      scale(1.09)
+      rotate(-4deg);
+  }
+
+  /* Animated arrows */
+
+  .home-link-card:hover svg.lucide-arrow-up-right,
+
+  aside a.group:hover svg.lucide-arrow-up-right {
+    animation: jp-arrow-pop 350ms ease;
+    transform: translate(3px, -3px);
+  }
+
+  a:hover svg.lucide-arrow-right,
+
+  button:not(:disabled):hover svg.lucide-arrow-right {
+    transform: translateX(5px);
+  }
+
+  /* Button lift */
+
+  .pastel-button:hover:not(:disabled),
+
+  section:has(h1.editorial-heading)
+    form
+    button:not(:disabled):hover,
+
+  section:has(.editorial-heading)
+    a.rounded-full:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+      0 9px 22px rgba(121, 84, 120, 0.19);
+  }
+
+  /* Button shimmer */
+
+  .pastel-button:hover:not(:disabled)::before,
+
+  section:has(h1.editorial-heading)
+    form
+    button:not(:disabled):hover::before,
+
+  section:has(.editorial-heading)
+    a.rounded-full:hover::before {
+    animation:
+      jp-shimmer 750ms var(--jp-ease);
+  }
+
+  .pastel-button:hover:not(:disabled) {
+    background: #674566;
+    border-color: #674566;
+  }
+
+  .pastel-button-outline:hover {
+    background-color: var(--jp-pink);
+
+    transform: translateY(-2px);
+  }
+
+  /* Search input hover */
+
+  section:has(h1.editorial-heading) form label:hover {
+    background-color: white;
+
+    border-color: var(--jp-mauve);
+  }
+
+  /* Bookmark excitement */
+
+  button:not(:disabled):hover svg.lucide-bookmark {
+    animation:
+      jp-icon-bounce 420ms var(--jp-ease);
+  }
+
+  /* Notification bell */
+
+  a:hover svg.lucide-bell,
+
+  button:not(:disabled):hover svg.lucide-bell {
+    transform: rotate(12deg);
+  }
+
+  /* Statistics */
+
+  section:has(h1.editorial-heading)
+    + section
+    > div
+    > div:hover
+    > div:first-child {
+    animation:
+      jp-icon-bounce 500ms var(--jp-ease);
+  }
+}
+
+/* =========================================
+   SCROLL REVEAL
+   ========================================= */
+
+@supports (animation-timeline: view()) {
+
+  @media (prefers-reduced-motion: no-preference) {
+
+    .home-link-card {
+      animation:
+        jp-scroll-reveal linear both;
+
+      animation-timeline: view();
+
+      animation-range:
+        entry 0% entry 85%;
+    }
+
+  }
+
+}
+
+/* =========================================
+   CLICK FEEDBACK
+   ========================================= */
+
+.pastel-button:active:not(:disabled),
+.pastel-button-outline:active:not(:disabled),
+.home-link-card:active,
+aside a.group:active,
+
+button:not(:disabled):active:has(svg.lucide-bookmark),
+
+header button:not(:disabled):active,
+
+section:has(h1.editorial-heading)
+  form
+  button:not(:disabled):active {
+  transform: scale(0.96);
+}
+
+/* =========================================
+   REUSABLE HERO & SECTIONS
+   ========================================= */
+
+.pastel-hero {
+  background: linear-gradient(
+    135deg,
+    #fff8fa,
+    #f4dce5,
+    #e8dff5
+  );
+
+  color: var(--jp-dark);
+}
+
+.pastel-section {
+  background-color: var(--jp-blush);
+}
+
+.pastel-section-alt {
+  background-color: var(--jp-lavender);
+}
+
+/* =========================================
+   FORM COMPONENTS
+   ========================================= */
+
+.pastel-input {
+  width: 100%;
+
+  padding: 12px 16px;
+
+  background: var(--jp-blush);
+  color: var(--jp-dark);
+
+  border: 1px solid var(--jp-mauve);
+  border-radius: 12px;
+
+  transition:
+    border-color 250ms ease,
+    box-shadow 250ms ease,
+    background-color 250ms ease;
+}
+
+.pastel-input:focus {
+  background: white;
+
+  border-color: var(--jp-plum);
+
+  box-shadow:
+    0 0 0 4px rgba(121, 84, 120, 0.12);
+}
+
+/* =========================================
+   BADGES
+   ========================================= */
+
+.pastel-badge {
+  display: inline-flex;
+  align-items: center;
+
+  padding: 5px 12px;
+
+  border-radius: 999px;
+
+  background: var(--jp-lavender);
+  color: #674566;
+
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* ICON BACKGROUNDS */
+
+.pastel-icon-pink {
+  background-color: var(--jp-pink);
+
+  color: var(--jp-plum);
+}
+
+.pastel-icon-lavender {
+  background-color: var(--jp-lavender);
+
+  color: var(--jp-plum);
+}
+
+/* SIDEBAR */
+
+.pastel-sidebar {
+  background-color: var(--jp-lavender);
+  color: var(--jp-dark);
+
+  border-right: 1px solid var(--jp-mauve);
+}
+
+/* FOOTER */
+
+.pastel-footer {
+  background-color: var(--jp-dark);
+  color: white;
+}
+
+/* SHADOW */
+
+.pastel-shadow {
+  box-shadow:
+    0 8px 30px rgba(121, 84, 120, 0.07);
+}
+
+/* =========================================
+   KEYBOARD ACCESSIBILITY
+   ========================================= */
+
+.home-link-card:focus-visible,
+.pastel-card:focus-visible,
+aside a.group:focus-visible {
+  outline: 2px solid var(--jp-plum);
+
+  outline-offset: 4px;
+}
+
+/* =========================================
+   REDUCED MOTION
+   ========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+
+    transition: none !important;
+  }
+
+  h1.editorial-heading > span {
+    background: none;
+
+    color: var(--jp-plum);
+  }
+
+  .home-link-card,
+
+  .pastel-card,
+
+  aside a.group,
+
+  header a,
+
+  header button,
+
+  .pastel-button,
+
+  .pastel-button-outline {
+    transform: none !important;
+    translate: none !important;
+
+    opacity: 1;
+  }
+}

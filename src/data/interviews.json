@@ -1,0 +1,112 @@
+[
+  {
+    "interview_id": 1,
+    "application_id": 1,
+    "recruiter_id": 1,
+    "interview_date": "2026-12-20 11:00:00",
+    "interview_type": "Technical",
+    "interview_mode": "Online",
+    "meeting_link": null,
+    "interview_status": "Scheduled",
+    "feedback": null
+  },
+  {
+    "interview_id": 2,
+    "application_id": 2,
+    "recruiter_id": 2,
+    "interview_date": "2026-12-20 11:00:00",
+    "interview_type": "HR",
+    "interview_mode": "Offline",
+    "meeting_link": null,
+    "interview_status": "Scheduled",
+    "feedback": null
+  },
+  {
+    "interview_id": 3,
+    "application_id": 3,
+    "recruiter_id": 3,
+    "interview_date": "2026-12-20 11:00:00",
+    "interview_type": "Managerial",
+    "interview_mode": "Online",
+    "meeting_link": null,
+    "interview_status": "Scheduled",
+    "feedback": null
+  },
+  {
+    "interview_id": 4,
+    "application_id": 4,
+    "recruiter_id": 4,
+    "interview_date": "2026-12-20 11:00:00",
+    "interview_type": "Technical",
+    "interview_mode": "Offline",
+    "meeting_link": null,
+    "interview_status": "Scheduled",
+    "feedback": null
+  },
+  {
+    "interview_id": 5,
+    "application_id": 5,
+    "recruiter_id": 5,
+    "interview_date": "2026-12-20 11:00:00",
+    "interview_type": "HR",
+    "interview_mode": "Online",
+    "meeting_link": null,
+    "interview_status": "Scheduled",
+    "feedback": null
+  },
+  {
+    "interview_id": 6,
+    "application_id": 6,
+    "recruiter_id": 6,
+    "interview_date": "2026-12-20 11:00:00",
+    "interview_type": "Managerial",
+    "interview_mode": "Offline",
+    "meeting_link": null,
+    "interview_status": "Scheduled",
+    "feedback": null
+  },
+  {
+    "interview_id": 7,
+    "application_id": 7,
+    "recruiter_id": 7,
+    "interview_date": "2026-12-20 11:00:00",
+    "interview_type": "Technical",
+    "interview_mode": "Online",
+    "meeting_link": null,
+    "interview_status": "Scheduled",
+    "feedback": null
+  },
+  {
+    "interview_id": 8,
+    "application_id": 8,
+    "recruiter_id": 1,
+    "interview_date": "2026-12-20 11:00:00",
+    "interview_type": "HR",
+    "interview_mode": "Offline",
+    "meeting_link": null,
+    "interview_status": "Scheduled",
+    "feedback": null
+  },
+  {
+    "interview_id": 9,
+    "application_id": 9,
+    "recruiter_id": 2,
+    "interview_date": "2026-12-20 11:00:00",
+    "interview_type": "Managerial",
+    "interview_mode": "Online",
+    "meeting_link": null,
+    "interview_status": "Scheduled",
+    "feedback": null
+  },
+  {
+    "interview_id": 10,
+    "application_id": 10,
+    "recruiter_id": 3,
+    "interview_date": "2026-12-20 11:00:00",
+    "interview_type": "Technical",
+    "interview_mode": "Offline",
+    "meeting_link": null,
+    "interview_status": "Scheduled",
+    "feedback": null
+  }
+]
