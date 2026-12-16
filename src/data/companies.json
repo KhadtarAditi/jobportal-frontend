@@ -2,85 +2,244 @@
   {
     "company_id": 1,
     "company_name": "Nexa Technologies",
-    "email": "company1@example.com",
-    "phone": null,
-    "website": null,
+    "website": "nexa.example.com",
     "industry": "Information Technology",
-    "company_size": "51-200",
-    "address": "Mumbai",
-    "company_description": "Nexa Technologies is a fictional company created for the JobPortal demonstration.",
-    "created_at": "2026-12-15 09:00:00"
+    "company_size": "100-500",
+    "company_description": "Software development company",
+    "created_at": "2026-12-07T12:48:47"
   },
   {
     "company_id": 2,
     "company_name": "BluePeak Analytics",
-    "email": "company2@example.com",
-    "phone": null,
-    "website": null,
+    "website": "bluepeak.example.com",
     "industry": "Data Analytics",
-    "company_size": "51-200",
-    "address": "Pune",
-    "company_description": "BluePeak Analytics is a fictional company created for the JobPortal demonstration.",
-    "created_at": "2026-12-15 09:00:00"
+    "company_size": "50-100",
+    "company_description": "AI and data analytics solutions",
+    "created_at": "2026-12-07T12:48:47"
   },
   {
     "company_id": 3,
     "company_name": "CloudBridge Systems",
-    "email": "company3@example.com",
-    "phone": null,
-    "website": null,
+    "website": "cloudbridge.example.com",
     "industry": "Cloud Computing",
-    "company_size": "51-200",
-    "address": "Navi Mumbai",
-    "company_description": "CloudBridge Systems is a fictional company created for the JobPortal demonstration.",
-    "created_at": "2026-12-15 09:00:00"
+    "company_size": "100-500",
+    "company_description": "Cloud infrastructure services",
+    "created_at": "2026-12-07T12:48:47"
   },
   {
     "company_id": 4,
     "company_name": "PixelForge Studio",
-    "email": "company4@example.com",
-    "phone": null,
-    "website": null,
+    "website": "pixelforge.example.com",
     "industry": "Design",
-    "company_size": "51-200",
-    "address": "Mumbai",
-    "company_description": "PixelForge Studio is a fictional company created for the JobPortal demonstration.",
-    "created_at": "2026-12-15 09:00:00"
+    "company_size": "10-50",
+    "company_description": "UI UX design services",
+    "created_at": "2026-12-07T12:48:47"
   },
   {
     "company_id": 5,
     "company_name": "GreenGrid Solutions",
-    "email": "company5@example.com",
-    "phone": null,
-    "website": null,
+    "website": "greengrid.example.com",
     "industry": "Cybersecurity",
-    "company_size": "51-200",
-    "address": "Pune",
-    "company_description": "GreenGrid Solutions is a fictional company created for the JobPortal demonstration.",
-    "created_at": "2026-12-15 09:00:00"
+    "company_size": "50-100",
+    "company_description": "Information security services",
+    "created_at": "2026-12-07T12:48:47"
   },
   {
     "company_id": 6,
     "company_name": "DataSpring Labs",
-    "email": "company6@example.com",
-    "phone": null,
-    "website": null,
+    "website": "dataspring.example.com",
     "industry": "Human Resources",
-    "company_size": "51-200",
-    "address": "Thane",
-    "company_description": "DataSpring Labs is a fictional company created for the JobPortal demonstration.",
-    "created_at": "2026-12-15 09:00:00"
+    "company_size": "50-100",
+    "company_description": "Recruitment solutions",
+    "created_at": "2026-12-07T12:48:47"
   },
   {
     "company_id": 7,
     "company_name": "BrightPath Consulting",
-    "email": "company7@example.com",
-    "phone": null,
-    "website": null,
+    "website": "brightpath.example.com",
     "industry": "Consulting",
-    "company_size": "51-200",
-    "address": "Mumbai",
-    "company_description": "BrightPath Consulting is a fictional company created for the JobPortal demonstration.",
-    "created_at": "2026-12-15 09:00:00"
+    "company_size": "100-500",
+    "company_description": "Business consulting services",
+    "created_at": "2026-12-07T12:48:47"
+  },
+  {
+    "company_id": 8,
+    "company_name": "Accenture (Demo)",
+    "website": null,
+    "industry": "Professional services and technology consulting",
+    "company_size": null,
+    "company_description": "Demo company reference for an independent student JobPortal. Not affiliated with or endorsed by the named company. All associated demo positions and salary packages are fictional; do not submit real personal information.",
+    "created_at": "2026-12-16T14:09:22"
+  },
+  {
+    "company_id": 9,
+    "company_name": "Adobe (Demo)",
+    "website": null,
+    "industry": "Creative and digital software",
+    "company_size": null,
+    "company_description": "Demo company reference for an independent student JobPortal. Not affiliated with or endorsed by the named company. All associated demo positions and salary packages are fictional; do not submit real personal information.",
+    "created_at": "2026-12-16T14:09:22"
+  },
+  {
+    "company_id": 10,
+    "company_name": "Amazon (Demo)",
+    "website": null,
+    "industry": "E-commerce and technology",
+    "company_size": null,
+    "company_description": "Demo company reference for an independent student JobPortal. Not affiliated with or endorsed by the named company. All associated demo positions and salary packages are fictional; do not submit real personal information.",
+    "created_at": "2026-12-16T14:09:22"
+  },
+  {
+    "company_id": 11,
+    "company_name": "Apple (Demo)",
+    "website": null,
+    "industry": "Consumer technology",
+    "company_size": null,
+    "company_description": "Demo company reference for an independent student JobPortal. Not affiliated with or endorsed by the named company. All associated demo positions and salary packages are fictional; do not submit real personal information.",
+    "created_at": "2026-12-16T14:09:22"
+  },
+  {
+    "company_id": 12,
+    "company_name": "Atlassian (Demo)",
+    "website": null,
+    "industry": "Collaboration software",
+    "company_size": null,
+    "company_description": "Demo company reference for an independent student JobPortal. Not affiliated with or endorsed by the named company. All associated demo positions and salary packages are fictional; do not submit real personal information.",
+    "created_at": "2026-12-16T14:09:22"
+  },
+  {
+    "company_id": 13,
+    "company_name": "Flipkart (Demo)",
+    "website": null,
+    "industry": "E-commerce technology",
+    "company_size": null,
+    "company_description": "Demo company reference for an independent student JobPortal. Not affiliated with or endorsed by the named company. All associated demo positions and salary packages are fictional; do not submit real personal information.",
+    "created_at": "2026-12-16T14:09:22"
+  },
+  {
+    "company_id": 14,
+    "company_name": "Google (Demo)",
+    "website": null,
+    "industry": "Technology and software",
+    "company_size": null,
+    "company_description": "Demo company reference for an independent student JobPortal. Not affiliated with or endorsed by the named company. All associated demo positions and salary packages are fictional; do not submit real personal information.",
+    "created_at": "2026-12-16T14:09:22"
+  },
+  {
+    "company_id": 15,
+    "company_name": "IBM (Demo)",
+    "website": null,
+    "industry": "Enterprise technology and consulting",
+    "company_size": null,
+    "company_description": "Demo company reference for an independent student JobPortal. Not affiliated with or endorsed by the named company. All associated demo positions and salary packages are fictional; do not submit real personal information.",
+    "created_at": "2026-12-16T14:09:22"
+  },
+  {
+    "company_id": 16,
+    "company_name": "Infosys (Demo)",
+    "website": null,
+    "industry": "IT services and consulting",
+    "company_size": null,
+    "company_description": "Demo company reference for an independent student JobPortal. Not affiliated with or endorsed by the named company. All associated demo positions and salary packages are fictional; do not submit real personal information.",
+    "created_at": "2026-12-16T14:09:22"
+  },
+  {
+    "company_id": 17,
+    "company_name": "JPMorgan Chase (Demo)",
+    "website": null,
+    "industry": "Financial services",
+    "company_size": null,
+    "company_description": "Demo company reference for an independent student JobPortal. Not affiliated with or endorsed by the named company. All associated demo positions and salary packages are fictional; do not submit real personal information.",
+    "created_at": "2026-12-16T14:09:22"
+  },
+  {
+    "company_id": 18,
+    "company_name": "Microsoft (Demo)",
+    "website": null,
+    "industry": "Enterprise software and cloud",
+    "company_size": null,
+    "company_description": "Demo company reference for an independent student JobPortal. Not affiliated with or endorsed by the named company. All associated demo positions and salary packages are fictional; do not submit real personal information.",
+    "created_at": "2026-12-16T14:09:22"
+  },
+  {
+    "company_id": 19,
+    "company_name": "NVIDIA (Demo)",
+    "website": null,
+    "industry": "Computing and semiconductors",
+    "company_size": null,
+    "company_description": "Demo company reference for an independent student JobPortal. Not affiliated with or endorsed by the named company. All associated demo positions and salary packages are fictional; do not submit real personal information.",
+    "created_at": "2026-12-16T14:09:22"
+  },
+  {
+    "company_id": 20,
+    "company_name": "Oracle (Demo)",
+    "website": null,
+    "industry": "Enterprise software and databases",
+    "company_size": null,
+    "company_description": "Demo company reference for an independent student JobPortal. Not affiliated with or endorsed by the named company. All associated demo positions and salary packages are fictional; do not submit real personal information.",
+    "created_at": "2026-12-16T14:09:22"
+  },
+  {
+    "company_id": 21,
+    "company_name": "PhonePe (Demo)",
+    "website": null,
+    "industry": "Financial technology",
+    "company_size": null,
+    "company_description": "Demo company reference for an independent student JobPortal. Not affiliated with or endorsed by the named company. All associated demo positions and salary packages are fictional; do not submit real personal information.",
+    "created_at": "2026-12-16T14:09:22"
+  },
+  {
+    "company_id": 22,
+    "company_name": "Razorpay (Demo)",
+    "website": null,
+    "industry": "Financial technology",
+    "company_size": null,
+    "company_description": "Demo company reference for an independent student JobPortal. Not affiliated with or endorsed by the named company. All associated demo positions and salary packages are fictional; do not submit real personal information.",
+    "created_at": "2026-12-16T14:09:22"
+  },
+  {
+    "company_id": 23,
+    "company_name": "Reliance Jio (Demo)",
+    "website": null,
+    "industry": "Telecommunications and digital technology",
+    "company_size": null,
+    "company_description": "Demo company reference for an independent student JobPortal. Not affiliated with or endorsed by the named company. All associated demo positions and salary packages are fictional; do not submit real personal information.",
+    "created_at": "2026-12-16T14:09:22"
+  },
+  {
+    "company_id": 24,
+    "company_name": "Salesforce (Demo)",
+    "website": null,
+    "industry": "Cloud business software",
+    "company_size": null,
+    "company_description": "Demo company reference for an independent student JobPortal. Not affiliated with or endorsed by the named company. All associated demo positions and salary packages are fictional; do not submit real personal information.",
+    "created_at": "2026-12-16T14:09:22"
+  },
+  {
+    "company_id": 25,
+    "company_name": "SAP (Demo)",
+    "website": null,
+    "industry": "Enterprise application software",
+    "company_size": null,
+    "company_description": "Demo company reference for an independent student JobPortal. Not affiliated with or endorsed by the named company. All associated demo positions and salary packages are fictional; do not submit real personal information.",
+    "created_at": "2026-12-16T14:09:22"
+  },
+  {
+    "company_id": 26,
+    "company_name": "Tata Consultancy Services (Demo)",
+    "website": null,
+    "industry": "IT services and consulting",
+    "company_size": null,
+    "company_description": "Demo company reference for an independent student JobPortal. Not affiliated with or endorsed by the named company. All associated demo positions and salary packages are fictional; do not submit real personal information.",
+    "created_at": "2026-12-16T14:09:22"
+  },
+  {
+    "company_id": 27,
+    "company_name": "Uber (Demo)",
+    "website": null,
+    "industry": "Mobility technology",
+    "company_size": null,
+    "company_description": "Demo company reference for an independent student JobPortal. Not affiliated with or endorsed by the named company. All associated demo positions and salary packages are fictional; do not submit real personal information.",
+    "created_at": "2026-12-16T14:09:22"
   }
 ]

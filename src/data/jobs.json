@@ -5,10 +5,10 @@
     "recruiter_id": 1,
     "category_id": 1,
     "job_title": "Java Developer",
-    "job_description": "We are looking for a motivated Java Developer with strong communication, problem-solving and teamwork skills.",
+    "job_description": "Develop Java applications",
     "location": "Mumbai",
-    "salary": 315000,
-    "job_type": "Full-time"
+    "salary": 315000.0,
+    "job_type": "Full Time"
   },
   {
     "job_id": 2,
@@ -16,10 +16,10 @@
     "recruiter_id": 2,
     "category_id": 2,
     "job_title": "Data Analyst",
-    "job_description": "We are looking for a motivated Data Analyst with strong communication, problem-solving and teamwork skills.",
+    "job_description": "Analyze business data",
     "location": "Pune",
-    "salary": 330000,
-    "job_type": "Full-time"
+    "salary": 330000.0,
+    "job_type": "Full Time"
   },
   {
     "job_id": 3,
@@ -27,10 +27,10 @@
     "recruiter_id": 3,
     "category_id": 3,
     "job_title": "Cloud Engineer",
-    "job_description": "We are looking for a motivated Cloud Engineer with strong communication, problem-solving and teamwork skills.",
+    "job_description": "Manage cloud infrastructure",
     "location": "Navi Mumbai",
-    "salary": 345000,
-    "job_type": "Full-time"
+    "salary": 345000.0,
+    "job_type": "Full Time"
   },
   {
     "job_id": 4,
@@ -38,10 +38,10 @@
     "recruiter_id": 4,
     "category_id": 4,
     "job_title": "UI Designer",
-    "job_description": "We are looking for a motivated UI Designer with strong communication, problem-solving and teamwork skills.",
+    "job_description": "Design user interfaces",
     "location": "Mumbai",
-    "salary": 360000,
-    "job_type": "Full-time"
+    "salary": 360000.0,
+    "job_type": "Full Time"
   },
   {
     "job_id": 5,
@@ -49,10 +49,10 @@
     "recruiter_id": 5,
     "category_id": 5,
     "job_title": "Security Analyst",
-    "job_description": "We are looking for a motivated Security Analyst with strong communication, problem-solving and teamwork skills.",
+    "job_description": "Monitor security threats",
     "location": "Pune",
-    "salary": 375000,
-    "job_type": "Full-time"
+    "salary": 375000.0,
+    "job_type": "Full Time"
   },
   {
     "job_id": 6,
@@ -60,10 +60,10 @@
     "recruiter_id": 6,
     "category_id": 6,
     "job_title": "HR Associate",
-    "job_description": "We are looking for a motivated HR Associate with strong communication, problem-solving and teamwork skills.",
+    "job_description": "Manage recruitment activities",
     "location": "Thane",
-    "salary": 390000,
-    "job_type": "Full-time"
+    "salary": 390000.0,
+    "job_type": "Full Time"
   },
   {
     "job_id": 7,
@@ -71,10 +71,10 @@
     "recruiter_id": 7,
     "category_id": 7,
     "job_title": "Business Analyst",
-    "job_description": "We are looking for a motivated Business Analyst with strong communication, problem-solving and teamwork skills.",
+    "job_description": "Analyze business requirements",
     "location": "Mumbai",
-    "salary": 405000,
-    "job_type": "Full-time"
+    "salary": 405000.0,
+    "job_type": "Full Time"
   },
   {
     "job_id": 8,
@@ -82,10 +82,10 @@
     "recruiter_id": 1,
     "category_id": 1,
     "job_title": "Python Developer",
-    "job_description": "We are looking for a motivated Python Developer with strong communication, problem-solving and teamwork skills.",
+    "job_description": "Develop Python applications",
     "location": "Mumbai",
-    "salary": 450000,
-    "job_type": "Full-time"
+    "salary": 450000.0,
+    "job_type": "Full Time"
   },
   {
     "job_id": 9,
@@ -93,10 +93,10 @@
     "recruiter_id": 2,
     "category_id": 2,
     "job_title": "Data Scientist",
-    "job_description": "We are looking for a motivated Data Scientist with strong communication, problem-solving and teamwork skills.",
+    "job_description": "Build machine learning models",
     "location": "Pune",
-    "salary": 650000,
-    "job_type": "Full-time"
+    "salary": 650000.0,
+    "job_type": "Full Time"
   },
   {
     "job_id": 10,
@@ -104,10 +104,10 @@
     "recruiter_id": 3,
     "category_id": 3,
     "job_title": "DevOps Engineer",
-    "job_description": "We are looking for a motivated DevOps Engineer with strong communication, problem-solving and teamwork skills.",
+    "job_description": "Manage CI CD pipelines",
     "location": "Navi Mumbai",
-    "salary": 600000,
-    "job_type": "Full-time"
+    "salary": 600000.0,
+    "job_type": "Full Time"
   },
   {
     "job_id": 11,
@@ -115,10 +115,10 @@
     "recruiter_id": 4,
     "category_id": 4,
     "job_title": "UX Researcher",
-    "job_description": "We are looking for a motivated UX Researcher with strong communication, problem-solving and teamwork skills.",
+    "job_description": "Conduct user research",
     "location": "Mumbai",
-    "salary": 420000,
-    "job_type": "Full-time"
+    "salary": 420000.0,
+    "job_type": "Full Time"
   },
   {
     "job_id": 12,
@@ -126,10 +126,10 @@
     "recruiter_id": 5,
     "category_id": 5,
     "job_title": "SOC Analyst",
-    "job_description": "We are looking for a motivated SOC Analyst with strong communication, problem-solving and teamwork skills.",
+    "job_description": "Monitor security operations",
     "location": "Pune",
-    "salary": 480000,
-    "job_type": "Full-time"
+    "salary": 480000.0,
+    "job_type": "Full Time"
   },
   {
     "job_id": 13,
@@ -137,9 +137,9 @@
     "recruiter_id": 6,
     "category_id": 6,
     "job_title": "HR Intern",
-    "job_description": "We are looking for a motivated HR Intern with strong communication, problem-solving and teamwork skills.",
+    "job_description": "Assist recruitment team",
     "location": "Thane",
-    "salary": 180000,
+    "salary": 180000.0,
     "job_type": "Internship"
   },
   {
@@ -148,10 +148,10 @@
     "recruiter_id": 7,
     "category_id": 7,
     "job_title": "Product Analyst",
-    "job_description": "We are looking for a motivated Product Analyst with strong communication, problem-solving and teamwork skills.",
+    "job_description": "Analyze product performance",
     "location": "Mumbai",
-    "salary": 500000,
-    "job_type": "Full-time"
+    "salary": 500000.0,
+    "job_type": "Full Time"
   },
   {
     "job_id": 15,
@@ -159,10 +159,10 @@
     "recruiter_id": 1,
     "category_id": 1,
     "job_title": "Frontend Developer",
-    "job_description": "We are looking for a motivated Frontend Developer with strong communication, problem-solving and teamwork skills.",
+    "job_description": "Develop website interfaces",
     "location": "Mumbai",
-    "salary": 400000,
-    "job_type": "Full-time"
+    "salary": 400000.0,
+    "job_type": "Full Time"
   },
   {
     "job_id": 16,
@@ -170,9 +170,9 @@
     "recruiter_id": 2,
     "category_id": 2,
     "job_title": "Machine Learning Intern",
-    "job_description": "We are looking for a motivated Machine Learning Intern with strong communication, problem-solving and teamwork skills.",
+    "job_description": "Develop ML models",
     "location": "Pune",
-    "salary": 240000,
+    "salary": 240000.0,
     "job_type": "Internship"
   },
   {
@@ -181,10 +181,10 @@
     "recruiter_id": 3,
     "category_id": 3,
     "job_title": "AWS Engineer",
-    "job_description": "We are looking for a motivated AWS Engineer with strong communication, problem-solving and teamwork skills.",
+    "job_description": "Manage AWS services",
     "location": "Navi Mumbai",
-    "salary": 700000,
-    "job_type": "Full-time"
+    "salary": 700000.0,
+    "job_type": "Full Time"
   },
   {
     "job_id": 18,
@@ -192,10 +192,10 @@
     "recruiter_id": 4,
     "category_id": 4,
     "job_title": "Graphic Designer",
-    "job_description": "We are looking for a motivated Graphic Designer with strong communication, problem-solving and teamwork skills.",
+    "job_description": "Create visual designs",
     "location": "Mumbai",
-    "salary": 300000,
-    "job_type": "Full-time"
+    "salary": 300000.0,
+    "job_type": "Part Time"
   },
   {
     "job_id": 19,
@@ -203,10 +203,10 @@
     "recruiter_id": 5,
     "category_id": 5,
     "job_title": "Network Engineer",
-    "job_description": "We are looking for a motivated Network Engineer with strong communication, problem-solving and teamwork skills.",
+    "job_description": "Maintain computer networks",
     "location": "Pune",
-    "salary": 450000,
-    "job_type": "Full-time"
+    "salary": 450000.0,
+    "job_type": "Full Time"
   },
   {
     "job_id": 20,
@@ -214,10 +214,10 @@
     "recruiter_id": 6,
     "category_id": 6,
     "job_title": "Talent Acquisition Executive",
-    "job_description": "We are looking for a motivated Talent Acquisition Executive with strong communication, problem-solving and teamwork skills.",
+    "job_description": "Recruit candidates",
     "location": "Thane",
-    "salary": 380000,
-    "job_type": "Full-time"
+    "salary": 380000.0,
+    "job_type": "Full Time"
   },
   {
     "job_id": 21,
@@ -225,9 +225,1340 @@
     "recruiter_id": 7,
     "category_id": 7,
     "job_title": "Project Coordinator",
-    "job_description": "We are looking for a motivated Project Coordinator with strong communication, problem-solving and teamwork skills.",
+    "job_description": "Coordinate project activities",
     "location": "Mumbai",
-    "salary": 420000,
+    "salary": 420000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 22,
+    "company_id": 1,
+    "recruiter_id": 8,
+    "category_id": 1,
+    "job_title": "Junior Python Developer",
+    "job_description": "Develop and maintain Python applications.",
+    "location": "Navi Mumbai",
+    "salary": 450000.0,
     "job_type": "Full-time"
+  },
+  {
+    "job_id": 23,
+    "company_id": 8,
+    "recruiter_id": null,
+    "category_id": 2,
+    "job_title": "[Demo] AI and Analytics Consultant",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Accenture (Demo). Illustrative annual CTC: INR 3,200,000. Example responsibilities: Develop analytical solutions and communicate model outcomes to stakeholders. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 3200000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 24,
+    "company_id": 8,
+    "recruiter_id": null,
+    "category_id": 3,
+    "job_title": "[Demo] Cloud Transformation Architect",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Accenture (Demo). Illustrative annual CTC: INR 3,800,000. Example responsibilities: Design modernization roadmaps and resilient cloud solutions. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Mumbai",
+    "salary": 3800000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 25,
+    "company_id": 8,
+    "recruiter_id": null,
+    "category_id": 5,
+    "job_title": "[Demo] Cyber Defense Consultant",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Accenture (Demo). Illustrative annual CTC: INR 2,800,000. Example responsibilities: Assess defensive capabilities and improve security response workflows. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Hyderabad",
+    "salary": 2800000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 26,
+    "company_id": 8,
+    "recruiter_id": null,
+    "category_id": 4,
+    "job_title": "[Demo] Digital Product Design Lead",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Accenture (Demo). Illustrative annual CTC: INR 2,900,000. Example responsibilities: Lead design research and translate findings into product concepts. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 2900000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 27,
+    "company_id": 8,
+    "recruiter_id": null,
+    "category_id": 6,
+    "job_title": "[Demo] Human Capital Consultant",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Accenture (Demo). Illustrative annual CTC: INR 2,400,000. Example responsibilities: Support organizational development and change management projects. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Mumbai",
+    "salary": 2400000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 28,
+    "company_id": 8,
+    "recruiter_id": null,
+    "category_id": 1,
+    "job_title": "[Demo] Software Engineering Lead",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Accenture (Demo). Illustrative annual CTC: INR 3,000,000. Example responsibilities: Lead application delivery and improve engineering quality practices. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Pune",
+    "salary": 3000000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 29,
+    "company_id": 9,
+    "recruiter_id": null,
+    "category_id": 3,
+    "job_title": "[Demo] Cloud Platform Engineer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Adobe (Demo). Illustrative annual CTC: INR 3,400,000. Example responsibilities: Improve service deployment automation and cloud cost efficiency. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Noida",
+    "salary": 3400000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 30,
+    "company_id": 9,
+    "recruiter_id": null,
+    "category_id": 2,
+    "job_title": "[Demo] Generative AI Engineer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Adobe (Demo). Illustrative annual CTC: INR 4,800,000. Example responsibilities: Prototype generative models and evaluate quality and safety metrics. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 4800000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 31,
+    "company_id": 9,
+    "recruiter_id": null,
+    "category_id": 7,
+    "job_title": "[Demo] Product Strategy Manager",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Adobe (Demo). Illustrative annual CTC: INR 3,700,000. Example responsibilities: Evaluate market opportunities and define measurable product objectives. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 3700000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 32,
+    "company_id": 9,
+    "recruiter_id": null,
+    "category_id": 1,
+    "job_title": "[Demo] Senior Frontend Engineer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Adobe (Demo). Illustrative annual CTC: INR 3,500,000. Example responsibilities: Build fast accessible interfaces for complex creative workflows. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Noida",
+    "salary": 3500000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 33,
+    "company_id": 9,
+    "recruiter_id": null,
+    "category_id": 4,
+    "job_title": "[Demo] Senior Visual Product Designer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Adobe (Demo). Illustrative annual CTC: INR 3,400,000. Example responsibilities: Translate creative product ideas into refined interaction prototypes. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 3400000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 34,
+    "company_id": 9,
+    "recruiter_id": null,
+    "category_id": 5,
+    "job_title": "[Demo] Software Security Engineer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Adobe (Demo). Illustrative annual CTC: INR 3,600,000. Example responsibilities: Build secure development tools and improve code security checks. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Noida",
+    "salary": 3600000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 35,
+    "company_id": 10,
+    "recruiter_id": null,
+    "category_id": 2,
+    "job_title": "[Demo] Applied Scientist",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Amazon (Demo). Illustrative annual CTC: INR 4,600,000. Example responsibilities: Develop statistical models and run experiments for discovery systems. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Hyderabad",
+    "salary": 4600000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 36,
+    "company_id": 10,
+    "recruiter_id": null,
+    "category_id": 3,
+    "job_title": "[Demo] Cloud DevOps Engineer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Amazon (Demo). Illustrative annual CTC: INR 3,000,000. Example responsibilities: Build deployment pipelines and improve operational reliability. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Hyderabad",
+    "salary": 3000000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 37,
+    "company_id": 10,
+    "recruiter_id": null,
+    "category_id": 4,
+    "job_title": "[Demo] Product Experience Designer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Amazon (Demo). Illustrative annual CTC: INR 2,700,000. Example responsibilities: Design intuitive journeys for digital shopping and service experiences. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 2700000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 38,
+    "company_id": 10,
+    "recruiter_id": null,
+    "category_id": 5,
+    "job_title": "[Demo] Security Operations Engineer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Amazon (Demo). Illustrative annual CTC: INR 2,800,000. Example responsibilities: Investigate security alerts and improve automated response workflows. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Hyderabad",
+    "salary": 2800000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 39,
+    "company_id": 10,
+    "recruiter_id": null,
+    "category_id": 7,
+    "job_title": "[Demo] Senior Product Manager",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Amazon (Demo). Illustrative annual CTC: INR 4,600,000. Example responsibilities: Define product strategy and prioritize features using customer insights. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 4600000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 40,
+    "company_id": 10,
+    "recruiter_id": null,
+    "category_id": 1,
+    "job_title": "[Demo] Software Development Engineer II",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Amazon (Demo). Illustrative annual CTC: INR 3,400,000. Example responsibilities: Deliver reliable APIs and optimize high-throughput commerce services. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 3400000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 41,
+    "company_id": 11,
+    "recruiter_id": null,
+    "category_id": 2,
+    "job_title": "[Demo] Computer Vision Engineer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Apple (Demo). Illustrative annual CTC: INR 5,000,000. Example responsibilities: Prototype visual recognition models and measure inference performance. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Hyderabad",
+    "salary": 5000000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 42,
+    "company_id": 11,
+    "recruiter_id": null,
+    "category_id": 4,
+    "job_title": "[Demo] Interaction Designer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Apple (Demo). Illustrative annual CTC: INR 3,500,000. Example responsibilities: Design polished interaction patterns and high-fidelity prototypes. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 3500000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 43,
+    "company_id": 11,
+    "recruiter_id": null,
+    "category_id": 1,
+    "job_title": "[Demo] iOS Software Engineer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Apple (Demo). Illustrative annual CTC: INR 4,200,000. Example responsibilities: Develop maintainable mobile features and improve app performance. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 4200000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 44,
+    "company_id": 11,
+    "recruiter_id": null,
+    "category_id": 3,
+    "job_title": "[Demo] Platform Reliability Engineer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Apple (Demo). Illustrative annual CTC: INR 3,900,000. Example responsibilities: Build monitoring systems and automate operational tasks. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 3900000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 45,
+    "company_id": 11,
+    "recruiter_id": null,
+    "category_id": 5,
+    "job_title": "[Demo] Privacy Engineer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Apple (Demo). Illustrative annual CTC: INR 4,500,000. Example responsibilities: Develop privacy-preserving controls and review data handling patterns. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Hyderabad",
+    "salary": 4500000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 46,
+    "company_id": 11,
+    "recruiter_id": null,
+    "category_id": 6,
+    "job_title": "[Demo] Technical Talent Partner",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Apple (Demo). Illustrative annual CTC: INR 2,600,000. Example responsibilities: Coordinate technical hiring plans and improve candidate experience. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 2600000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 47,
+    "company_id": 12,
+    "recruiter_id": null,
+    "category_id": 4,
+    "job_title": "[Demo] Principal Product Designer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Atlassian (Demo). Illustrative annual CTC: INR 4,500,000. Example responsibilities: Guide complex experience design and mentor design contributors. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 4500000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 48,
+    "company_id": 12,
+    "recruiter_id": null,
+    "category_id": 2,
+    "job_title": "[Demo] Product Data Scientist",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Atlassian (Demo). Illustrative annual CTC: INR 4,200,000. Example responsibilities: Analyze product experiments and build decision-support models. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 4200000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 49,
+    "company_id": 12,
+    "recruiter_id": null,
+    "category_id": 5,
+    "job_title": "[Demo] Security Automation Engineer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Atlassian (Demo). Illustrative annual CTC: INR 3,900,000. Example responsibilities: Automate security verification and remediation workflows. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 3900000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 50,
+    "company_id": 12,
+    "recruiter_id": null,
+    "category_id": 1,
+    "job_title": "[Demo] Senior Backend Engineer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Atlassian (Demo). Illustrative annual CTC: INR 4,600,000. Example responsibilities: Design robust collaboration services and improve system performance. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 4600000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 51,
+    "company_id": 12,
+    "recruiter_id": null,
+    "category_id": 7,
+    "job_title": "[Demo] Senior Delivery Manager",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Atlassian (Demo). Illustrative annual CTC: INR 4,100,000. Example responsibilities: Coordinate cross-functional delivery and improve team outcomes. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 4100000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 52,
+    "company_id": 12,
+    "recruiter_id": null,
+    "category_id": 3,
+    "job_title": "[Demo] Senior SRE",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Atlassian (Demo). Illustrative annual CTC: INR 4,800,000. Example responsibilities: Improve platform resilience and automate incident prevention. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 4800000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 53,
+    "company_id": 13,
+    "recruiter_id": null,
+    "category_id": 7,
+    "job_title": "[Demo] Category Business Manager",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Flipkart (Demo). Illustrative annual CTC: INR 3,000,000. Example responsibilities: Plan category performance and track business growth metrics. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Mumbai",
+    "salary": 3000000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 54,
+    "company_id": 13,
+    "recruiter_id": null,
+    "category_id": 4,
+    "job_title": "[Demo] Commerce UX Designer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Flipkart (Demo). Illustrative annual CTC: INR 2,700,000. Example responsibilities: Improve product discovery and checkout journeys through testing. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 2700000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 55,
+    "company_id": 13,
+    "recruiter_id": null,
+    "category_id": 3,
+    "job_title": "[Demo] DevOps Lead",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Flipkart (Demo). Illustrative annual CTC: INR 3,600,000. Example responsibilities: Maintain reliable delivery pipelines and improve observability. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 3600000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 56,
+    "company_id": 13,
+    "recruiter_id": null,
+    "category_id": 5,
+    "job_title": "[Demo] Information Security Manager",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Flipkart (Demo). Illustrative annual CTC: INR 3,500,000. Example responsibilities: Coordinate security governance and defensive engineering priorities. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 3500000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 57,
+    "company_id": 13,
+    "recruiter_id": null,
+    "category_id": 2,
+    "job_title": "[Demo] Recommendation Systems Engineer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Flipkart (Demo). Illustrative annual CTC: INR 3,700,000. Example responsibilities: Prototype personalized recommendation models and evaluate ranking quality. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 3700000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 58,
+    "company_id": 13,
+    "recruiter_id": null,
+    "category_id": 1,
+    "job_title": "[Demo] Senior Android Engineer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Flipkart (Demo). Illustrative annual CTC: INR 3,500,000. Example responsibilities: Deliver mobile commerce features and improve application stability. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 3500000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 59,
+    "company_id": 14,
+    "recruiter_id": null,
+    "category_id": 3,
+    "job_title": "[Demo] Cloud Solutions Architect",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Google (Demo). Illustrative annual CTC: INR 5,200,000. Example responsibilities: Design secure cloud architectures and guide workload migrations. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 5200000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 60,
+    "company_id": 14,
+    "recruiter_id": null,
+    "category_id": 2,
+    "job_title": "[Demo] Machine Learning Engineer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Google (Demo). Illustrative annual CTC: INR 4,500,000. Example responsibilities: Train and evaluate machine learning models for product use cases. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Hyderabad",
+    "salary": 4500000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 61,
+    "company_id": 14,
+    "recruiter_id": null,
+    "category_id": 4,
+    "job_title": "[Demo] Product Designer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Google (Demo). Illustrative annual CTC: INR 3,200,000. Example responsibilities: Create accessible interfaces and validate concepts through user research. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 3200000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 62,
+    "company_id": 14,
+    "recruiter_id": null,
+    "category_id": 5,
+    "job_title": "[Demo] Security Engineer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Google (Demo). Illustrative annual CTC: INR 4,000,000. Example responsibilities: Review application security and build automated threat prevention controls. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Hyderabad",
+    "salary": 4000000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 63,
+    "company_id": 14,
+    "recruiter_id": null,
+    "category_id": 1,
+    "job_title": "[Demo] Senior Software Engineer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Google (Demo). Illustrative annual CTC: INR 4,800,000. Example responsibilities: Design scalable services and improve distributed system reliability. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 4800000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 64,
+    "company_id": 14,
+    "recruiter_id": null,
+    "category_id": 7,
+    "job_title": "[Demo] Technical Program Manager",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Google (Demo). Illustrative annual CTC: INR 5,000,000. Example responsibilities: Coordinate cross-functional engineering milestones and delivery risks. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 5000000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 65,
+    "company_id": 15,
+    "recruiter_id": null,
+    "category_id": 5,
+    "job_title": "[Demo] Cybersecurity Consultant",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from IBM (Demo). Illustrative annual CTC: INR 2,600,000. Example responsibilities: Assess enterprise security posture and recommend defensive improvements. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Pune",
+    "salary": 2600000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 66,
+    "company_id": 15,
+    "recruiter_id": null,
+    "category_id": 2,
+    "job_title": "[Demo] Data Scientist",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from IBM (Demo). Illustrative annual CTC: INR 2,700,000. Example responsibilities: Build predictive models and communicate actionable business insights. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 2700000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 67,
+    "company_id": 15,
+    "recruiter_id": null,
+    "category_id": 4,
+    "job_title": "[Demo] Enterprise UX Designer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from IBM (Demo). Illustrative annual CTC: INR 2,100,000. Example responsibilities: Improve complex business workflows through research and prototyping. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 2100000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 68,
+    "company_id": 15,
+    "recruiter_id": null,
+    "category_id": 3,
+    "job_title": "[Demo] Hybrid Cloud Consultant",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from IBM (Demo). Illustrative annual CTC: INR 3,200,000. Example responsibilities: Design hybrid infrastructure solutions and document migration plans. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Hyderabad",
+    "salary": 3200000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 69,
+    "company_id": 15,
+    "recruiter_id": null,
+    "category_id": 6,
+    "job_title": "[Demo] Learning and Development Manager",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from IBM (Demo). Illustrative annual CTC: INR 2,000,000. Example responsibilities: Design employee learning programs and measure development outcomes. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 2000000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 70,
+    "company_id": 15,
+    "recruiter_id": null,
+    "category_id": 1,
+    "job_title": "[Demo] Senior Java Developer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from IBM (Demo). Illustrative annual CTC: INR 2,200,000. Example responsibilities: Develop maintainable Java services and improve automated test coverage. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Pune",
+    "salary": 2200000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 71,
+    "company_id": 16,
+    "recruiter_id": null,
+    "category_id": 7,
+    "job_title": "[Demo] Business Transformation Consultant",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Infosys (Demo). Illustrative annual CTC: INR 2,600,000. Example responsibilities: Analyze business processes and develop improvement roadmaps. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Pune",
+    "salary": 2600000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 72,
+    "company_id": 16,
+    "recruiter_id": null,
+    "category_id": 5,
+    "job_title": "[Demo] Cloud Security Consultant",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Infosys (Demo). Illustrative annual CTC: INR 2,500,000. Example responsibilities: Review cloud configurations and help teams strengthen defensive controls. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Pune",
+    "salary": 2500000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 73,
+    "company_id": 16,
+    "recruiter_id": null,
+    "category_id": 3,
+    "job_title": "[Demo] DevOps Consultant",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Infosys (Demo). Illustrative annual CTC: INR 2,500,000. Example responsibilities: Improve CI and CD processes and automate infrastructure tasks. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Hyderabad",
+    "salary": 2500000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 74,
+    "company_id": 16,
+    "recruiter_id": null,
+    "category_id": 2,
+    "job_title": "[Demo] Senior Data Engineer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Infosys (Demo). Illustrative annual CTC: INR 2,400,000. Example responsibilities: Build reliable data pipelines and validate analytical datasets. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 2400000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 75,
+    "company_id": 16,
+    "recruiter_id": null,
+    "category_id": 1,
+    "job_title": "[Demo] Senior React Developer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Infosys (Demo). Illustrative annual CTC: INR 2,000,000. Example responsibilities: Develop accessible React interfaces and reusable application components. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Pune",
+    "salary": 2000000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 76,
+    "company_id": 16,
+    "recruiter_id": null,
+    "category_id": 4,
+    "job_title": "[Demo] Service Design Consultant",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Infosys (Demo). Illustrative annual CTC: INR 1,800,000. Example responsibilities: Map service journeys and design practical workflow improvements. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 1800000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 77,
+    "company_id": 17,
+    "recruiter_id": null,
+    "category_id": 7,
+    "job_title": "[Demo] Business Analytics Manager",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from JPMorgan Chase (Demo). Illustrative annual CTC: INR 3,600,000. Example responsibilities: Analyze operational performance and communicate strategic recommendations. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Mumbai",
+    "salary": 3600000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 78,
+    "company_id": 17,
+    "recruiter_id": null,
+    "category_id": 3,
+    "job_title": "[Demo] Cloud Engineering Lead",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from JPMorgan Chase (Demo). Illustrative annual CTC: INR 4,400,000. Example responsibilities: Design resilient infrastructure and maintain secure delivery workflows. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 4400000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 79,
+    "company_id": 17,
+    "recruiter_id": null,
+    "category_id": 4,
+    "job_title": "[Demo] Financial Services UX Designer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from JPMorgan Chase (Demo). Illustrative annual CTC: INR 3,000,000. Example responsibilities: Improve usability of financial workflows through research and testing. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Mumbai",
+    "salary": 3000000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 80,
+    "company_id": 17,
+    "recruiter_id": null,
+    "category_id": 2,
+    "job_title": "[Demo] Quantitative Data Scientist",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from JPMorgan Chase (Demo). Illustrative annual CTC: INR 4,800,000. Example responsibilities: Develop statistical models and validate analytical methodologies. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Mumbai",
+    "salary": 4800000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 81,
+    "company_id": 17,
+    "recruiter_id": null,
+    "category_id": 1,
+    "job_title": "[Demo] Senior Software Engineer - Java",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from JPMorgan Chase (Demo). Illustrative annual CTC: INR 4,000,000. Example responsibilities: Build reliable enterprise services and support controlled release processes. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Mumbai",
+    "salary": 4000000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 82,
+    "company_id": 17,
+    "recruiter_id": null,
+    "category_id": 5,
+    "job_title": "[Demo] Technology Risk Manager",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from JPMorgan Chase (Demo). Illustrative annual CTC: INR 3,900,000. Example responsibilities: Assess technology controls and coordinate risk mitigation priorities. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Mumbai",
+    "salary": 3900000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 83,
+    "company_id": 18,
+    "recruiter_id": null,
+    "category_id": 2,
+    "job_title": "[Demo] AI Research Engineer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Microsoft (Demo). Illustrative annual CTC: INR 5,200,000. Example responsibilities: Prototype AI algorithms and evaluate model quality against benchmarks. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 5200000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 84,
+    "company_id": 18,
+    "recruiter_id": null,
+    "category_id": 3,
+    "job_title": "[Demo] Azure Infrastructure Engineer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Microsoft (Demo). Illustrative annual CTC: INR 3,500,000. Example responsibilities: Automate infrastructure provisioning and improve cloud observability. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Pune",
+    "salary": 3500000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 85,
+    "company_id": 18,
+    "recruiter_id": null,
+    "category_id": 5,
+    "job_title": "[Demo] Cloud Security Architect",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Microsoft (Demo). Illustrative annual CTC: INR 5,400,000. Example responsibilities: Design identity, access and cloud security controls for enterprise workloads. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 5400000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 86,
+    "company_id": 18,
+    "recruiter_id": null,
+    "category_id": 6,
+    "job_title": "[Demo] HR Business Partner",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Microsoft (Demo). Illustrative annual CTC: INR 3,100,000. Example responsibilities: Support workforce planning and employee development programs. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Hyderabad",
+    "salary": 3100000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 87,
+    "company_id": 18,
+    "recruiter_id": null,
+    "category_id": 1,
+    "job_title": "[Demo] Senior Full Stack Engineer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Microsoft (Demo). Illustrative annual CTC: INR 4,000,000. Example responsibilities: Build responsive web applications and maintain reliable service APIs. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Hyderabad",
+    "salary": 4000000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 88,
+    "company_id": 18,
+    "recruiter_id": null,
+    "category_id": 4,
+    "job_title": "[Demo] UX Researcher",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Microsoft (Demo). Illustrative annual CTC: INR 2,900,000. Example responsibilities: Plan usability studies and synthesize insights for product teams. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Hyderabad",
+    "salary": 2900000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 89,
+    "company_id": 19,
+    "recruiter_id": null,
+    "category_id": 3,
+    "job_title": "[Demo] AI Infrastructure Architect",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from NVIDIA (Demo). Illustrative annual CTC: INR 6,000,000. Example responsibilities: Design scalable infrastructure for accelerated computing workloads. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 6000000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 90,
+    "company_id": 19,
+    "recruiter_id": null,
+    "category_id": 2,
+    "job_title": "[Demo] Deep Learning Engineer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from NVIDIA (Demo). Illustrative annual CTC: INR 5,800,000. Example responsibilities: Optimize deep learning training and inference workloads. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Pune",
+    "salary": 5800000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 91,
+    "company_id": 19,
+    "recruiter_id": null,
+    "category_id": 4,
+    "job_title": "[Demo] Developer Experience Designer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from NVIDIA (Demo). Illustrative annual CTC: INR 2,700,000. Example responsibilities: Design usable interfaces and documentation journeys for developer tools. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Pune",
+    "salary": 2700000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 92,
+    "company_id": 19,
+    "recruiter_id": null,
+    "category_id": 7,
+    "job_title": "[Demo] Engineering Program Manager",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from NVIDIA (Demo). Illustrative annual CTC: INR 4,500,000. Example responsibilities: Coordinate technical delivery across software and hardware teams. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 4500000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 93,
+    "company_id": 19,
+    "recruiter_id": null,
+    "category_id": 1,
+    "job_title": "[Demo] GPU Software Engineer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from NVIDIA (Demo). Illustrative annual CTC: INR 4,800,000. Example responsibilities: Develop performance-sensitive software and profile compute kernels. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 4800000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 94,
+    "company_id": 19,
+    "recruiter_id": null,
+    "category_id": 5,
+    "job_title": "[Demo] Product Security Engineer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from NVIDIA (Demo). Illustrative annual CTC: INR 4,100,000. Example responsibilities: Assess secure software development practices and verify remediation. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 4100000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 95,
+    "company_id": 20,
+    "recruiter_id": null,
+    "category_id": 3,
+    "job_title": "[Demo] Cloud Infrastructure Engineer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Oracle (Demo). Illustrative annual CTC: INR 3,300,000. Example responsibilities: Automate cloud operations and improve system scalability. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 3300000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 96,
+    "company_id": 20,
+    "recruiter_id": null,
+    "category_id": 2,
+    "job_title": "[Demo] Data Platform Scientist",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Oracle (Demo). Illustrative annual CTC: INR 3,200,000. Example responsibilities: Evaluate data platform experiments and develop analytical models. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Hyderabad",
+    "salary": 3200000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 97,
+    "company_id": 20,
+    "recruiter_id": null,
+    "category_id": 4,
+    "job_title": "[Demo] Design Systems Specialist",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Oracle (Demo). Illustrative annual CTC: INR 2,400,000. Example responsibilities: Maintain reusable design components and accessibility patterns. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Hyderabad",
+    "salary": 2400000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 98,
+    "company_id": 20,
+    "recruiter_id": null,
+    "category_id": 7,
+    "job_title": "[Demo] Enterprise Solutions Manager",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Oracle (Demo). Illustrative annual CTC: INR 3,500,000. Example responsibilities: Translate customer needs into enterprise solution roadmaps. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Mumbai",
+    "salary": 3500000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 99,
+    "company_id": 20,
+    "recruiter_id": null,
+    "category_id": 5,
+    "job_title": "[Demo] Identity Security Engineer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Oracle (Demo). Illustrative annual CTC: INR 3,000,000. Example responsibilities: Design identity lifecycle controls and strengthen access governance. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 3000000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 100,
+    "company_id": 20,
+    "recruiter_id": null,
+    "category_id": 1,
+    "job_title": "[Demo] Senior Database Engineer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Oracle (Demo). Illustrative annual CTC: INR 3,200,000. Example responsibilities: Improve database-backed applications through query tuning and reliability work. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 3200000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 101,
+    "company_id": 21,
+    "recruiter_id": null,
+    "category_id": 4,
+    "job_title": "[Demo] Fintech Product Designer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from PhonePe (Demo). Illustrative annual CTC: INR 2,800,000. Example responsibilities: Design clear payment flows and accessible financial experiences. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 2800000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 102,
+    "company_id": 21,
+    "recruiter_id": null,
+    "category_id": 2,
+    "job_title": "[Demo] Fraud Analytics Data Scientist",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from PhonePe (Demo). Illustrative annual CTC: INR 3,500,000. Example responsibilities: Develop analytical models for unusual transaction detection. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 3500000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 103,
+    "company_id": 21,
+    "recruiter_id": null,
+    "category_id": 1,
+    "job_title": "[Demo] Payments Backend Engineer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from PhonePe (Demo). Illustrative annual CTC: INR 3,600,000. Example responsibilities: Develop reliable transaction services and improve automated test coverage. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 3600000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 104,
+    "company_id": 21,
+    "recruiter_id": null,
+    "category_id": 5,
+    "job_title": "[Demo] Payments Security Engineer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from PhonePe (Demo). Illustrative annual CTC: INR 3,600,000. Example responsibilities: Assess transaction system security and strengthen access controls. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 3600000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 105,
+    "company_id": 21,
+    "recruiter_id": null,
+    "category_id": 3,
+    "job_title": "[Demo] Platform DevOps Engineer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from PhonePe (Demo). Illustrative annual CTC: INR 3,400,000. Example responsibilities: Automate application deployment and strengthen service reliability. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Pune",
+    "salary": 3400000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 106,
+    "company_id": 21,
+    "recruiter_id": null,
+    "category_id": 6,
+    "job_title": "[Demo] Talent Acquisition Lead",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from PhonePe (Demo). Illustrative annual CTC: INR 2,300,000. Example responsibilities: Coordinate hiring projects and improve recruitment operations. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 2300000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 107,
+    "company_id": 22,
+    "recruiter_id": null,
+    "category_id": 5,
+    "job_title": "[Demo] Application Security Lead",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Razorpay (Demo). Illustrative annual CTC: INR 3,800,000. Example responsibilities: Guide secure development reviews and vulnerability remediation. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 3800000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 108,
+    "company_id": 22,
+    "recruiter_id": null,
+    "category_id": 3,
+    "job_title": "[Demo] Cloud Automation Engineer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Razorpay (Demo). Illustrative annual CTC: INR 2,900,000. Example responsibilities: Automate infrastructure workflows and operational monitoring. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 2900000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 109,
+    "company_id": 22,
+    "recruiter_id": null,
+    "category_id": 7,
+    "job_title": "[Demo] Product Operations Manager",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Razorpay (Demo). Illustrative annual CTC: INR 2,600,000. Example responsibilities: Coordinate product launches and track operational readiness. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Mumbai",
+    "salary": 2600000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 110,
+    "company_id": 22,
+    "recruiter_id": null,
+    "category_id": 2,
+    "job_title": "[Demo] Risk Data Scientist",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Razorpay (Demo). Illustrative annual CTC: INR 3,300,000. Example responsibilities: Create risk models and evaluate model performance over time. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 3300000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 111,
+    "company_id": 22,
+    "recruiter_id": null,
+    "category_id": 1,
+    "job_title": "[Demo] Senior API Engineer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Razorpay (Demo). Illustrative annual CTC: INR 3,400,000. Example responsibilities: Build dependable payments APIs and improve developer integrations. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 3400000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 112,
+    "company_id": 22,
+    "recruiter_id": null,
+    "category_id": 4,
+    "job_title": "[Demo] Senior Product Experience Designer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Razorpay (Demo). Illustrative annual CTC: INR 2,800,000. Example responsibilities: Simplify financial workflows with research-driven design. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 2800000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 113,
+    "company_id": 23,
+    "recruiter_id": null,
+    "category_id": 3,
+    "job_title": "[Demo] Cloud Infrastructure Architect",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Reliance Jio (Demo). Illustrative annual CTC: INR 3,400,000. Example responsibilities: Design scalable cloud infrastructure and improve service monitoring. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Navi Mumbai",
+    "salary": 3400000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 114,
+    "company_id": 23,
+    "recruiter_id": null,
+    "category_id": 4,
+    "job_title": "[Demo] Digital Experience Designer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Reliance Jio (Demo). Illustrative annual CTC: INR 2,100,000. Example responsibilities: Design clear interfaces for digital service experiences. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Mumbai",
+    "salary": 2100000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 115,
+    "company_id": 23,
+    "recruiter_id": null,
+    "category_id": 7,
+    "job_title": "[Demo] Digital Transformation Manager",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Reliance Jio (Demo). Illustrative annual CTC: INR 3,000,000. Example responsibilities: Plan process modernization and coordinate measurable delivery outcomes. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Mumbai",
+    "salary": 3000000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 116,
+    "company_id": 23,
+    "recruiter_id": null,
+    "category_id": 5,
+    "job_title": "[Demo] Network Security Specialist",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Reliance Jio (Demo). Illustrative annual CTC: INR 2,600,000. Example responsibilities: Review network controls and support security monitoring. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Navi Mumbai",
+    "salary": 2600000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 117,
+    "company_id": 23,
+    "recruiter_id": null,
+    "category_id": 1,
+    "job_title": "[Demo] Senior Python Developer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Reliance Jio (Demo). Illustrative annual CTC: INR 2,300,000. Example responsibilities: Build Python services and integrate enterprise platform APIs. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Navi Mumbai",
+    "salary": 2300000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 118,
+    "company_id": 23,
+    "recruiter_id": null,
+    "category_id": 2,
+    "job_title": "[Demo] Telecom Data Scientist",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Reliance Jio (Demo). Illustrative annual CTC: INR 2,600,000. Example responsibilities: Analyze system data and develop predictive performance models. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Navi Mumbai",
+    "salary": 2600000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 119,
+    "company_id": 24,
+    "recruiter_id": null,
+    "category_id": 5,
+    "job_title": "[Demo] Application Security Specialist",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Salesforce (Demo). Illustrative annual CTC: INR 3,400,000. Example responsibilities: Review application controls and support vulnerability management. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Hyderabad",
+    "salary": 3400000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 120,
+    "company_id": 24,
+    "recruiter_id": null,
+    "category_id": 2,
+    "job_title": "[Demo] Marketing Data Scientist",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Salesforce (Demo). Illustrative annual CTC: INR 3,100,000. Example responsibilities: Build predictive analytics and evaluate campaign performance. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 3100000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 121,
+    "company_id": 24,
+    "recruiter_id": null,
+    "category_id": 6,
+    "job_title": "[Demo] People Analytics Manager",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Salesforce (Demo). Illustrative annual CTC: INR 2,700,000. Example responsibilities: Analyze workforce trends and support evidence-based HR decisions. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 2700000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 122,
+    "company_id": 24,
+    "recruiter_id": null,
+    "category_id": 1,
+    "job_title": "[Demo] Platform Software Engineer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Salesforce (Demo). Illustrative annual CTC: INR 3,600,000. Example responsibilities: Develop extensible cloud applications and maintain API integrations. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Hyderabad",
+    "salary": 3600000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 123,
+    "company_id": 24,
+    "recruiter_id": null,
+    "category_id": 4,
+    "job_title": "[Demo] Senior UX Designer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Salesforce (Demo). Illustrative annual CTC: INR 3,200,000. Example responsibilities: Design accessible enterprise product experiences and prototypes. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 3200000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 124,
+    "company_id": 24,
+    "recruiter_id": null,
+    "category_id": 3,
+    "job_title": "[Demo] Site Reliability Engineer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Salesforce (Demo). Illustrative annual CTC: INR 3,900,000. Example responsibilities: Improve service availability through automation and incident learning. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Hyderabad",
+    "salary": 3900000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 125,
+    "company_id": 25,
+    "recruiter_id": null,
+    "category_id": 4,
+    "job_title": "[Demo] Business Applications Designer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from SAP (Demo). Illustrative annual CTC: INR 2,400,000. Example responsibilities: Simplify enterprise workflows using user-centered design methods. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 2400000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 126,
+    "company_id": 25,
+    "recruiter_id": null,
+    "category_id": 2,
+    "job_title": "[Demo] Business Data Scientist",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from SAP (Demo). Illustrative annual CTC: INR 2,800,000. Example responsibilities: Develop analytical models for business process improvement. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 2800000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 127,
+    "company_id": 25,
+    "recruiter_id": null,
+    "category_id": 3,
+    "job_title": "[Demo] Enterprise Cloud Architect",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from SAP (Demo). Illustrative annual CTC: INR 3,800,000. Example responsibilities: Design resilient architectures for enterprise cloud applications. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 3800000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 128,
+    "company_id": 25,
+    "recruiter_id": null,
+    "category_id": 7,
+    "job_title": "[Demo] Enterprise Product Owner",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from SAP (Demo). Illustrative annual CTC: INR 3,200,000. Example responsibilities: Prioritize a product backlog and align delivery with business needs. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 3200000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 129,
+    "company_id": 25,
+    "recruiter_id": null,
+    "category_id": 5,
+    "job_title": "[Demo] Governance Risk and Compliance Analyst",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from SAP (Demo). Illustrative annual CTC: INR 2,300,000. Example responsibilities: Assess security controls and support compliance evidence collection. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Gurugram",
+    "salary": 2300000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 130,
+    "company_id": 25,
+    "recruiter_id": null,
+    "category_id": 1,
+    "job_title": "[Demo] SAP BTP Developer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from SAP (Demo). Illustrative annual CTC: INR 2,600,000. Example responsibilities: Build enterprise extensions and maintain platform integration workflows. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 2600000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 131,
+    "company_id": 26,
+    "recruiter_id": null,
+    "category_id": 3,
+    "job_title": "[Demo] Cloud Migration Lead",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Tata Consultancy Services (Demo). Illustrative annual CTC: INR 2,700,000. Example responsibilities: Plan cloud migrations and improve deployment practices. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 2700000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 132,
+    "company_id": 26,
+    "recruiter_id": null,
+    "category_id": 6,
+    "job_title": "[Demo] HR Operations Manager",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Tata Consultancy Services (Demo). Illustrative annual CTC: INR 1,800,000. Example responsibilities: Improve employee operations and workforce reporting. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Mumbai",
+    "salary": 1800000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 133,
+    "company_id": 26,
+    "recruiter_id": null,
+    "category_id": 2,
+    "job_title": "[Demo] Machine Learning Consultant",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Tata Consultancy Services (Demo). Illustrative annual CTC: INR 2,400,000. Example responsibilities: Prototype machine learning solutions for business workflows. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Mumbai",
+    "salary": 2400000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 134,
+    "company_id": 26,
+    "recruiter_id": null,
+    "category_id": 5,
+    "job_title": "[Demo] Security Compliance Consultant",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Tata Consultancy Services (Demo). Illustrative annual CTC: INR 2,200,000. Example responsibilities: Assess security controls and help teams document remediation. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Mumbai",
+    "salary": 2200000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 135,
+    "company_id": 26,
+    "recruiter_id": null,
+    "category_id": 1,
+    "job_title": "[Demo] Senior Java Full Stack Developer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Tata Consultancy Services (Demo). Illustrative annual CTC: INR 2,100,000. Example responsibilities: Implement enterprise features and maintain reliable application services. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Pune",
+    "salary": 2100000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 136,
+    "company_id": 26,
+    "recruiter_id": null,
+    "category_id": 4,
+    "job_title": "[Demo] UX Design Consultant",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Tata Consultancy Services (Demo). Illustrative annual CTC: INR 1,800,000. Example responsibilities: Conduct user research and prototype enterprise interfaces. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Pune",
+    "salary": 1800000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 137,
+    "company_id": 27,
+    "recruiter_id": null,
+    "category_id": 1,
+    "job_title": "[Demo] Backend Distributed Systems Engineer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Uber (Demo). Illustrative annual CTC: INR 5,000,000. Example responsibilities: Develop resilient services for real-time matching and transactions. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 5000000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 138,
+    "company_id": 27,
+    "recruiter_id": null,
+    "category_id": 2,
+    "job_title": "[Demo] Decision Scientist",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Uber (Demo). Illustrative annual CTC: INR 4,200,000. Example responsibilities: Build models and experiments for marketplace decisions. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Hyderabad",
+    "salary": 4200000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 139,
+    "company_id": 27,
+    "recruiter_id": null,
+    "category_id": 5,
+    "job_title": "[Demo] Detection and Response Engineer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Uber (Demo). Illustrative annual CTC: INR 3,600,000. Example responsibilities: Improve detection coverage and defensive incident response processes. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 3600000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 140,
+    "company_id": 27,
+    "recruiter_id": null,
+    "category_id": 3,
+    "job_title": "[Demo] Infrastructure Software Engineer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Uber (Demo). Illustrative annual CTC: INR 4,600,000. Example responsibilities: Maintain scalable platform services and improve deployment tooling. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Hyderabad",
+    "salary": 4600000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 141,
+    "company_id": 27,
+    "recruiter_id": null,
+    "category_id": 7,
+    "job_title": "[Demo] Marketplace Operations Manager",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Uber (Demo). Illustrative annual CTC: INR 3,300,000. Example responsibilities: Analyze operational metrics and coordinate service improvements. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Mumbai",
+    "salary": 3300000.0,
+    "job_type": "Full Time"
+  },
+  {
+    "job_id": 142,
+    "company_id": 27,
+    "recruiter_id": null,
+    "category_id": 4,
+    "job_title": "[Demo] Marketplace Product Designer",
+    "job_description": "DEMO LISTING - Fictional example for an independent student JobPortal. Not a verified vacancy or an offer from Uber (Demo). Illustrative annual CTC: INR 3,600,000. Example responsibilities: Design clear experiences for multi-sided digital marketplaces. Do not submit real personal information or resumes to this demo listing.",
+    "location": "Bengaluru",
+    "salary": 3600000.0,
+    "job_type": "Full Time"
   }
 ]

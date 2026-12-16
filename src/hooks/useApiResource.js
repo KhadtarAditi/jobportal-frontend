@@ -1,9 +1,26 @@
+
 import {
   useEffect,
   useState,
 } from "react";
 
 import { apiRequest } from "../api/client";
+
+// Public demonstration data only
+import localJobs from "../data/jobs.json";
+import localCompanies from "../data/companies.json";
+import localCategories from "../data/categories.json";
+
+// Fallback is restricted to public endpoints
+const publicFallbackData = {
+  "/jobs/": localJobs,
+  "/companies/": localCompanies,
+  "/categories/": localCategories,
+};
+
+const hasApiBaseUrl = Boolean(
+  import.meta.env.VITE_API_BASE_URL?.trim()
+);
 
 export function asList(data) {
   if (Array.isArray(data)) {
@@ -32,8 +49,26 @@ export default function useApiResource(
 
   const key = `${path}:${auth}:${scope}:${revision}`;
 
+  // Never use fallback data for protected endpoints
+  const hasFallback =
+    !auth &&
+    Object.prototype.hasOwnProperty.call(
+      publicFallbackData,
+      path
+    );
+
+  const fallbackData = hasFallback
+    ? publicFallbackData[path]
+    : null;
+
+  // Production demo mode when no hosted API is configured
+  const useDemoData =
+    import.meta.env.PROD &&
+    !hasApiBaseUrl &&
+    hasFallback;
+
   useEffect(() => {
-    if (!path) return;
+    if (!path || useDemoData) return;
 
     const controller = new AbortController();
 
@@ -52,28 +87,64 @@ export default function useApiResource(
       })
       .catch((error) => {
         if (!controller.signal.aborted) {
+          const canFallback =
+            hasFallback &&
+            (
+              !error.status ||
+              error.status >= 500
+            );
+
+          if (canFallback) {
+            console.warn(
+              `API unavailable for ${path}. Using demo data.`
+            );
+          }
+
           setState({
             key,
-            data: null,
-            error: error.message,
+            data: canFallback
+              ? fallbackData
+              : null,
+            error: canFallback
+              ? ""
+              : error.message,
           });
         }
       });
 
     return () => controller.abort();
 
-  }, [path, auth, key]);
+  }, [
+    path,
+    auth,
+    key,
+    useDemoData,
+    hasFallback,
+    fallbackData,
+  ]);
 
   function refresh() {
     setRevision((previous) => previous + 1);
   }
 
   return {
-    data: state.key === key ? state.data : null,
+    data: useDemoData
+      ? fallbackData
+      : state.key === key
+        ? state.data
+        : null,
 
-    error: state.key === key ? state.error : "",
+    error: useDemoData
+      ? ""
+      : state.key === key
+        ? state.error
+        : "",
 
-    loading: Boolean(path && state.key !== key),
+    loading: Boolean(
+      path &&
+      !useDemoData &&
+      state.key !== key
+    ),
 
     refresh,
   };

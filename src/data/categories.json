@@ -2,78 +2,89 @@
   {
     "category_id": 1,
     "category_name": "Software Development",
-    "description": "Explore careers in Software Development.",
+    "description": "Software and programming jobs",
     "parent_category_id": null,
-    "category_image": null,
-    "status": "active",
+    "category_image": "software.png",
+    "status": "Active",
     "created_by": 16,
-    "created_at": "2026-12-15 09:00:00",
-    "updated_at": "2026-12-15 09:00:00"
+    "created_at": "2026-12-07T12:49:17",
+    "updated_at": "2026-12-07T12:49:17"
   },
   {
     "category_id": 2,
     "category_name": "Data Science",
-    "description": "Explore careers in Data Science.",
+    "description": "AI and data analytics jobs",
     "parent_category_id": null,
-    "category_image": null,
-    "status": "active",
+    "category_image": "data.png",
+    "status": "Active",
     "created_by": 17,
-    "created_at": "2026-12-15 09:00:00",
-    "updated_at": "2026-12-15 09:00:00"
+    "created_at": "2026-12-07T12:49:17",
+    "updated_at": "2026-12-07T12:49:17"
   },
   {
     "category_id": 3,
     "category_name": "Cloud Computing",
-    "description": "Explore careers in Cloud Computing.",
+    "description": "Cloud and DevOps jobs",
     "parent_category_id": null,
-    "category_image": null,
-    "status": "active",
+    "category_image": "cloud.png",
+    "status": "Active",
     "created_by": 18,
-    "created_at": "2026-12-15 09:00:00",
-    "updated_at": "2026-12-15 09:00:00"
+    "created_at": "2026-12-07T12:49:17",
+    "updated_at": "2026-12-07T12:49:17"
   },
   {
     "category_id": 4,
     "category_name": "Design",
-    "description": "Explore careers in Design.",
+    "description": "UI UX and graphic design jobs",
     "parent_category_id": null,
-    "category_image": null,
-    "status": "active",
+    "category_image": "design.png",
+    "status": "Active",
     "created_by": 19,
-    "created_at": "2026-12-15 09:00:00",
-    "updated_at": "2026-12-15 09:00:00"
+    "created_at": "2026-12-07T12:49:17",
+    "updated_at": "2026-12-07T12:49:17"
   },
   {
     "category_id": 5,
     "category_name": "Cybersecurity",
-    "description": "Explore careers in Cybersecurity.",
+    "description": "Information security jobs",
     "parent_category_id": null,
-    "category_image": null,
-    "status": "active",
+    "category_image": "security.png",
+    "status": "Active",
     "created_by": 20,
-    "created_at": "2026-12-15 09:00:00",
-    "updated_at": "2026-12-15 09:00:00"
+    "created_at": "2026-12-07T12:49:17",
+    "updated_at": "2026-12-07T12:49:17"
   },
   {
     "category_id": 6,
     "category_name": "Human Resources",
-    "description": "Explore careers in Human Resources.",
+    "description": "Recruitment and HR jobs",
     "parent_category_id": null,
-    "category_image": null,
-    "status": "active",
+    "category_image": "hr.png",
+    "status": "Active",
     "created_by": 21,
-    "created_at": "2026-12-15 09:00:00",
-    "updated_at": "2026-12-15 09:00:00"
+    "created_at": "2026-12-07T12:49:17",
+    "updated_at": "2026-12-07T12:49:17"
   },
   {
     "category_id": 7,
     "category_name": "Business Management",
-    "description": "Explore careers in Business Management.",
+    "description": "Business and management jobs",
+    "parent_category_id": null,
+    "category_image": "business.png",
+    "status": "Active",
+    "created_by": 22,
+    "created_at": "2026-12-07T12:49:17",
+    "updated_at": "2026-12-07T12:49:17"
+  },
+  {
+    "category_id": 8,
+    "category_name": "Surbhi Transaction Demo",
+    "description": "Testing COMMIT",
     "parent_category_id": null,
     "category_image": null,
-    "status": "active",
-    "created_by": 22,
-    "created_at": "2026-12-15 09:00:00",
-    "updated_at": "2026-12-15 09:00:00"
+    "status": "Active",
+    "created_by": null,
+    "created_at": null,
+    "updated_at": null
   }
 ]
